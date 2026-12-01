@@ -47,6 +47,9 @@
                 [Code]
                 </a>
                 {% endif%}
+                {% if pub.bibtex %}
+                <a href="#" class="bibtex-toggle" role="button" aria-expanded="false" aria-controls="bibtex-{{pub.ID}}">[BibTeX]</a>
+                {% endif%}
                 {% if pub.star %}
                 <div style="position: relative; top: 0.2rem;">
                 <a class="github-button" href={{pub.star}} data-color-scheme="no-preference: light; light: light; dark: light;" data-show-count="true">Star</a>
@@ -58,6 +61,12 @@
                 </a>
                 {% endif%}
             </div>
+            {% if pub.bibtex %}
+            <div class="bibtex-box" id="bibtex-{{pub.ID}}" hidden>
+                <button type="button" class="bibtex-copy">Copy</button>
+                <pre>{{ pub.bibtex | escape }}</pre>
+            </div>
+            {% endif %}
         </div>
         <div class="pubmediacontainer">
             {% if pub.mediaa %}

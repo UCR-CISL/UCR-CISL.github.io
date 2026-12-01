@@ -1,4 +1,5 @@
 import os
+import re
 import argparse
 import bibtexparser
 from bibtexparser.middlewares import SeparateCoAuthors, SplitNameParts
@@ -19,7 +20,30 @@ def load_venues():
 
 booktitle_series_map = load_venues()
 
-def add_new_articles(bibdbs):
+# Fields used only by the website (links, images, badges, highlights) or too
+# long for a citation; they are left out of the copyable BibTeX.
+BIBTEX_EXCLUDE = {
+    'img', 'tag', 'code', 'web', 'star', 'demo', 'data', 'talk', 'model', 'hfdl',
+    'slides', 'video', 'keywords', 'abstract', 'note',
+    'mediaa', 'mediaaurl', 'mediab', 'mediaburl', 'mediac', 'mediacurl',
+}
+
+def entry_to_bibtex(entry):
+    """Format one raw bibtexparser entry as a clean BibTeX citation."""
+    lines = ['@%s{%s,' % (entry.entry_type, entry.key)]
+    fields = [f for f in entry.fields if f.key.lower() not in BIBTEX_EXCLUDE]
+    for i, f in enumerate(fields):
+        value = str(f.value).strip()
+        if f.key.lower() == 'author':
+            # Drop equal-contribution markers (e.g. "Bo Wu*") from citations.
+            value = re.sub(r'\s*\*+(?=\s+and\b|\s*[}"]?$)', '', value)
+        if not (value.startswith('{') or value.startswith('"')):
+            value = '{' + value + '}'
+        lines.append('  %s = %s%s' % (f.key, value, ',' if i < len(fields) - 1 else ''))
+    lines.append('}')
+    return '\n'.join(lines)
+
+def add_new_articles(bibdbs, bibtex_by_key=None):
 
     print("Adding {} articles".format(len(bibdbs)))
 
@@ -50,6 +74,9 @@ def add_new_articles(bibdbs):
 
         bibdb['conf'] = conf
 
+        if bibtex_by_key and bibdb.get('ID') in bibtex_by_key:
+            bibdb['bibtex'] = bibtex_by_key[bibdb['ID']]
+
         # print(bibdb['author'])
         if 'author' in bibdb:
             names = bibdb['author']
@@ -74,13 +101,18 @@ def add_new_articles(bibdbs):
 
 _PARSE_MIDDLEWARE = [SeparateCoAuthors(), SplitNameParts()]
 
+def _raw_bibtex(tex_string):
+    # Parse again without the author-splitting middleware so names stay as written.
+    raw = bibtexparser.parse_string(tex_string)
+    return {e.key: entry_to_bibtex(e) for e in raw.entries}
+
 def add_new_articles_from_tex_file(tex_fp):
-    library = bibtexparser.parse_file(tex_fp, append_middleware=_PARSE_MIDDLEWARE)
-    add_new_articles([dict(entry.items()) for entry in library.entries])
+    with open(tex_fp) as fh:
+        add_new_articles_from_tex_string(fh.read())
 
 def add_new_articles_from_tex_string(tex_string):
     library = bibtexparser.parse_string(tex_string, append_middleware=_PARSE_MIDDLEWARE)
-    add_new_articles([dict(entry.items()) for entry in library.entries])
+    add_new_articles([dict(entry.items()) for entry in library.entries], _raw_bibtex(tex_string))
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
