@@ -4,6 +4,14 @@
   author: Chao-Yeh Chen, Tiffany Chen, Lin Duan, Tianyi Hu, Yu-Hsiang Huang, Umar
     Iqbal, Jiefeng Li, Edy Lim, Yanchen Liu, Yihan Pang, Hang Qiu, Jun Saito, Shao
     Su, Qingsi Wang, Xiufeng Xie
+  bibtex: "@techreport{EgoHand,\n  title = {EgoHand: Monocular 3D Hand Reconstruction\
+    \ from Egocentric Video},\n  author = {Chao-Yeh Chen and Tiffany Chen and Lin\
+    \ Duan and Tianyi Hu and Yu-Hsiang Huang and Umar Iqbal and Jiefeng Li and Edy\
+    \ Lim and Yanchen Liu and Yihan Pang and Hang Qiu and Jun Saito and Shao Su and\
+    \ Qingsi Wang and Xiufeng Xie},\n  institution = {NVIDIA},\n  year = {2026},\n\
+    \  month = {10},\n  series = {NVIDIA GTC'26 Berlin},\n  eprint = {2610.30293},\n\
+    \  archivePrefix = {arXiv},\n  primaryClass = {cs.CV},\n  url = {https://arxiv.org/abs/2610.30293}\n\
+    }"
   code: https://github.com/NVIDIA/IsaacCapture/tree/main/src/python/isaaccapture_egopost
   conf: NVIDIA GTC'26 Berlin
   eprint: '2610.30293'
@@ -27,6 +35,15 @@
   archivePrefix: arXiv
   author: Yuyang Yuan, Jason Wu, Mohammadali Khodabandehlou, Jianpeng Yao, Hang Qiu,
     Mani Srivastava
+  bibtex: "@inproceedings{yuan2026separating,\n  author = {Yuan, Yuyang and Wu, Jason\
+    \ and Khodabandehlou, Mohammadali and Yao, Jianpeng and Qiu, Hang and Srivastava,\
+    \ Mani},\n  title = {Separating Environment and Sensor Shift from Acquisition\
+    \ Protocol in Physical Vision Benchmarks},\n  booktitle = {The 1st Workshop on\
+    \ Physical World AI: Geometry, Characteristics, and Multimodal Sensing (NeurIPS\
+    \ 2026)},\n  series = {NeurIPS '26 Workshop on Physical World AI},\n  year = {2026},\n\
+    \  month = {12},\n  address = {Sydney, Australia},\n  eprint = {2611.33507},\n\
+    \  archivePrefix = {arXiv},\n  primaryClass = {cs.CV},\n  url = {https://arxiv.org/abs/2611.33507}\n\
+    }"
   booktitle: 'The 1st Workshop on Physical World AI: Geometry, Characteristics, and
     Multimodal Sensing (NeurIPS 2026)'
   conf: NeurIPS '26 Workshop on Physical World AI
@@ -42,6 +59,13 @@
   ID: CooperScene
   author: Bo Wu*, Ruoshen Mo*, Justin Yue, Yanyu Zhang, Janice Nguyen, Guoyuan Wu,
     Amit Roy-Chowdhury, Matthew J. Barth, Hang Qiu
+  bibtex: "@inproceedings{CooperScene,\n  title = {CooperScene: Multi-Modal Cooperative\
+    \ Autonomy Benchmark with C-V2X Communication Characterization},\n  author = {Bo\
+    \ Wu and Ruoshen Mo and Justin Yue and Yanyu Zhang and Janice Nguyen and Guoyuan\
+    \ Wu and Amit Roy-Chowdhury and Matthew J. Barth and Hang Qiu},\n  booktitle =\
+    \ {Proceedings of The 19th European Conference on Computer Vision},\n  series\
+    \ = {ECCV '26},\n  month = {09},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.31219}\n\
+    }"
   booktitle: Proceedings of The 19th European Conference on Computer Vision
   code: https://github.com/UCR-CISL/CooperScene
   conf: ECCV '26
@@ -64,6 +88,14 @@
   ID: CooperSceneDemo
   author: Bo Wu, Ruoshen Mo, Justin Yue, Yanyu Zhang, Janice Nguyen, Guoyuan Wu, Amit
     Roy-Chowdhury, Matthew Barth, Hang Qiu
+  bibtex: "@inproceedings{CooperSceneDemo,\n  author = {Wu, Bo and Mo, Ruoshen and\
+    \ Yue, Justin and Zhang, Yanyu and Nguyen, Janice and Wu, Guoyuan and Roy-Chowdhury,\
+    \ Amit and Barth, Matthew and Qiu, Hang},\n  title = {Demo: CooperScene: Multi-Modal\
+    \ Cooperative Autonomy Benchmark under C-V2X Communication Constraints},\n  booktitle\
+    \ = {Proceedings of the 32nd Annual International Conference on Mobile Computing\
+    \ and Networking},\n  series = {ACM MobiCom '26},\n  publisher = {ACM},\n  year\
+    \ = {2026},\n  month = {10},\n  pages = {1762\u20131764},\n  doi = {10.1145/3795866.3848478},\n\
+    \  url = {https://doi.org/10.1145/3795866.3848478}\n}"
   booktitle: Proceedings of the 32nd Annual International Conference on Mobile Computing
     and Networking
   conf: ACM MobiCom '26
@@ -80,6 +112,12 @@
   ID: SWAN
   author: Jason Wu, Shir-Kang Scott Jin, Yuyang Yuan, Maggie Wigness, Lance M. Kaplan,
     Hang Qiu, Mani Srivastava
+  bibtex: "@inproceedings{SWAN,\n  title = {SWAN: World-Aware Adaptive Multimodal\
+    \ Networks for Runtime Variations},\n  author = {Jason Wu and Shir-Kang Scott\
+    \ Jin and Yuyang Yuan and Maggie Wigness and Lance M. Kaplan and Hang Qiu and\
+    \ Mani Srivastava},\n  booktitle = {Proceedings of The 19th European Conference\
+    \ on Computer Vision},\n  series = {ECCV '26},\n  month = {09},\n  year = {2026},\n\
+    \  url = {https://arxiv.org/abs/2604.26181}\n}"
   booktitle: Proceedings of The 19th European Conference on Computer Vision
   code: https://github.com/nesl/SWAN
   conf: ECCV '26
@@ -93,6 +131,12 @@
 - ENTRYTYPE: inproceedings
   ID: DMW
   author: Zehao Wang, Huaide Jiang, Shuaiwu Dong, Yuping Wang, Hang Qiu, Jiachen Li
+  bibtex: "@inproceedings{DMW,\n  title = {Drive My Way: Preference Alignment of Vision-Language-Action\
+    \ Model for Personalized Driving},\n  author = {Zehao Wang and Huaide Jiang and\
+    \ Shuaiwu Dong and Yuping Wang and Hang Qiu and Jiachen Li},\n  booktitle = {Proceedings\
+    \ of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n  series\
+    \ = {CVPR '26},\n  month = {06},\n  year = {2026},\n  url = {https://arxiv.org/abs/2603.25740}\n\
+    }"
   booktitle: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern
     Recognition
   code: https://github.com/tasl-lab/DMW
@@ -109,6 +153,11 @@
 - ENTRYTYPE: inproceedings
   ID: CooperTrim
   author: Shilpa Mukhopadhyay, Amit Roy-Chowdhury, Hang Qiu
+  bibtex: "@inproceedings{CooperTrim,\n  title = {CooperTrim: Adaptive Data Selection\
+    \ for Uncertainty-Aware Cooperative Perception},\n  author = {Shilpa Mukhopadhyay\
+    \ and Amit Roy-Chowdhury and Hang Qiu},\n  booktitle = {The Fourteenth International\
+    \ Conference on Learning Representations},\n  month = {04},\n  year = {2026},\n\
+    \  url = {https://arxiv.org/abs/2602.13287},\n  series = {ICLR '26}\n}"
   booktitle: The Fourteenth International Conference on Learning Representations
   code: https://github.com/UCR-CISL/CooperTrim
   conf: ICLR '26
@@ -124,6 +173,12 @@
   ID: pgr
   author: Pengxi Zeng, Alberto Presta, Jonah Reinis, Dinesh Bharadia, Hang Qiu, Pamela
     Cosman
+  bibtex: "@inproceedings{pgr,\n  title = {Can We Remove the Ground? Obstacle-aware\
+    \ Point Cloud Compression for Remote Object Detection},\n  author = {Pengxi Zeng\
+    \ and Alberto Presta and Jonah Reinis and Dinesh Bharadia and Hang Qiu and Pamela\
+    \ Cosman},\n  booktitle = {2026 International Conference on Computing, Networking\
+    \ and Communications},\n  series = {ICNC},\n  year = {2026},\n  month = {02},\n\
+    \  url = {https://arxiv.org/abs/2410.00582}\n}"
   booktitle: 2026 International Conference on Computing, Networking and Communications
   conf: ICNC
   month: '02'
@@ -136,6 +191,14 @@
   ID: EyesOnContext
   author: Mehak Saleem, Siyan Li, Marco Miralles, Eunjeong Hyeon, Guoyuan Wu, Hang
     Qiu, Matthew J. Barth
+  bibtex: "@inproceedings{EyesOnContext,\n  author = {Saleem, Mehak and Li, Siyan\
+    \ and Miralles, Marco and Hyeon, Eunjeong and Wu, Guoyuan and Qiu, Hang and Barth,\
+    \ Matthew J.},\n  title = {Eyes on Context: Intelligent Driver Monitoring System\
+    \ with Driving Scene Awareness},\n  booktitle = {2026 IEEE Transportation Electrification\
+    \ Conference \\& Expo (ITEC) \\& Electric Aircraft Technologies Symposium (EATS)\
+    \ (ITEC+EATS)},\n  series = {IEEE ITEC+EATS '26},\n  publisher = {IEEE},\n  year\
+    \ = {2026},\n  month = {06},\n  pages = {1\u20136},\n  doi = {10.1109/iteceats66641.2026.11592901},\n\
+    \  url = {https://doi.org/10.1109/iteceats66641.2026.11592901}\n}"
   booktitle: 2026 IEEE Transportation Electrification Conference \& Expo (ITEC) \&
     Electric Aircraft Technologies Symposium (EATS) (ITEC+EATS)
   conf: IEEE ITEC+EATS '26
@@ -152,6 +215,14 @@
   ID: GNSSSpoofing
   author: Mike Stas, Janice Nguyen, Ronald W. Snyder, Ruoshen Mo, Hang Qiu, Matthew
     J. Barth
+  bibtex: "@inproceedings{GNSSSpoofing,\n  author = {Stas, Mike and Nguyen, Janice\
+    \ and Snyder, Ronald W. and Mo, Ruoshen and Qiu, Hang and Barth, Matthew J.},\n\
+    \  title = {Sensor- and Communication-Based GNSS Spoofing and Jamming Detection\
+    \ Framework for Connected and Automated Vehicle Applications},\n  booktitle =\
+    \ {Proceedings of the ION 2026 Pacific PNT Meeting},\n  series = {ION Pacific\
+    \ PNT '26},\n  publisher = {Institute of Navigation},\n  issn = {2331-6284},\n\
+    \  year = {2026},\n  month = {05},\n  pages = {786\u2013800},\n  doi = {10.33012/2026.20611},\n\
+    \  url = {https://doi.org/10.33012/2026.20611}\n}"
   booktitle: Proceedings of the ION 2026 Pacific PNT Meeting
   conf: ION Pacific PNT '26
   doi: 10.33012/2026.20611
@@ -168,6 +239,13 @@
   ID: CoopReflect
   author: Jiaxun Cui, Chen Tang, Jarrett Holtz, Janice Nguyen, Alessandro G. Allievi,
     Hang Qiu, Peter Stone
+  bibtex: "@inproceedings{CoopReflect,\n  title = {CoopReflect: Towards Natural Language\
+    \ Communication for Cooperative Autonomous Driving via Multi-Agent Learning},\n\
+    \  author = {Jiaxun Cui and Chen Tang and Jarrett Holtz and Janice Nguyen and\
+    \ Alessandro G. Allievi and Hang Qiu and Peter Stone},\n  booktitle = {Proceedings\
+    \ of the 25th International Conference on Autonomous Agents and Multiagent Systems},\n\
+    \  year = {2026},\n  month = {05},\n  url = {https://arxiv.org/abs/2505.18334},\n\
+    \  series = {AAMAS '26}\n}"
   booktitle: Proceedings of the 25th International Conference on Autonomous Agents
     and Multiagent Systems
   code: https://github.com/cuijiaxun/talking-vehicles
@@ -186,6 +264,12 @@
 - ENTRYTYPE: inproceedings
   ID: CloserCloud
   author: Pragya Sharma, Hang Qiu, Mani Srivastava
+  bibtex: "@inproceedings{CloserCloud,\n  author = {Sharma, Pragya and Qiu, Hang and\
+    \ Srivastava, Mani},\n  booktitle = {2025 34th International Conference on Computer\
+    \ Communications and Networks (ICCCN)},\n  series = {ICCCN '25},\n  title = {Cloud\
+    \ Is Closer Than It Appears: Revisiting the Tradeoffs of Distributed Real-Time\
+    \ Inference},\n  year = {2025},\n  month = {08},\n  volume = {},\n  number = {},\n\
+    \  pages = {1-9},\n  doi = {10.1109/ICCCN65249.2025.11133852}\n}"
   booktitle: 2025 34th International Conference on Computer Communications and Networks
     (ICCCN)
   conf: ICCCN '25
@@ -205,6 +289,12 @@
   ID: BEVCalib
   author: Weiduo Yuan, Jerry Li, Justin Yue, Divyank Shah, Konstantinos Karydis, Hang
     Qiu
+  bibtex: "@inproceedings{BEVCalib,\n  title = {BEVCALIB: LiDAR-Camera Calibration\
+    \ via Geometry-Guided Bird's-Eye View Representations},\n  author = {Weiduo Yuan\
+    \ and Jerry Li and Justin Yue and Divyank Shah and Konstantinos Karydis and Hang\
+    \ Qiu},\n  year = {2025},\n  month = {09},\n  booktitle = {9th Annual Conference\
+    \ on Robot Learning},\n  series = {CoRL '25},\n  url = {https://arxiv.org/abs/2506.02587}\n\
+    }"
   booktitle: 9th Annual Conference on Robot Learning
   code: https://github.com/UCR-CISL/BEVCalib
   conf: CoRL '25
@@ -224,6 +314,13 @@
   ID: CATS
   author: Namo Asavisanu, Tina Khezresmaeilzadeh, Rohan Sequeira, Hang Qiu, Fawad
     Ahmad, Konstantinos Psounis, Ramesh Govindan
+  bibtex: "@article{CATS,\n  author = {Asavisanu, Namo and Khezresmaeilzadeh, Tina\
+    \ and Sequeira, Rohan and Qiu, Hang and Ahmad, Fawad and Psounis, Konstantinos\
+    \ and Govindan, Ramesh},\n  journal = {IEEE Transactions on Vehicular Technology},\n\
+    \  title = {CATS: A Framework for Cooperative Autonomy Trust \\& Security},\n\
+    \  year = {2025},\n  month = {03},\n  volume = {74},\n  number = {7},\n  pages\
+    \ = {10092-10108},\n  doi = {10.1109/TVT.2025.3546194},\n  series = {IEEE TVT},\n\
+    \  url = {https://ieeexplore.ieee.org/document/10919219}\n}"
   conf: IEEE TVT
   doi: 10.1109/TVT.2025.3546194
   img: cats.png
@@ -243,6 +340,13 @@
 - ENTRYTYPE: inproceedings
   ID: SEE-V2X
   author: Ruoshen Mo, Bo Wu, Zhaowei Tan, Hang Qiu
+  bibtex: "@inproceedings{SEE-V2X,\n  author = {Mo, Ruoshen and Wu, Bo and Tan, Zhaowei\
+    \ and Qiu, Hang},\n  title = {SEE-V2X: C-V2X Direct Communication Dataset: An\
+    \ Application-Centric Approach},\n  year = {2025},\n  month = {05},\n  publisher\
+    \ = {Association for Computing Machinery},\n  url = {https://doi.org/10.1145/3715014.3722077},\n\
+    \  booktitle = {Proceedings of the 23rd ACM Conference on Embedded Networked Sensor\
+    \ Systems},\n  pages = {305\u2013311},\n  numpages = {7},\n  series = {ACM SenSys\
+    \ '25}\n}"
   booktitle: Proceedings of the 23rd ACM Conference on Embedded Networked Sensor Systems
   code: https://github.com/UCR-CISL/SEE-V2X/
   conf: ACM SenSys '25
@@ -261,6 +365,13 @@
 - ENTRYTYPE: inproceedings
   ID: SEE-V2X-Poster
   author: Ruoshen Mo, Bo Wu, Zhaowei Tan, Hang Qiu
+  bibtex: "@inproceedings{SEE-V2X-Poster,\n  author = {Mo, Ruoshen and Wu, Bo and\
+    \ Tan, Zhaowei and Qiu, Hang},\n  title = {Poster Abstract: SEE-V2X: Empirical\
+    \ Evaluation of C-V2X Direct Communication in Real-World Scenarios},\n  booktitle\
+    \ = {Proceedings of the 23rd ACM Conference on Embedded Networked Sensor Systems},\n\
+    \  series = {ACM SenSys '25},\n  publisher = {ACM},\n  year = {2025},\n  month\
+    \ = {05},\n  pages = {598\u2013599},\n  doi = {10.1145/3715014.3724026},\n  url\
+    \ = {https://doi.org/10.1145/3715014.3724026}\n}"
   booktitle: Proceedings of the 23rd ACM Conference on Embedded Networked Sensor Systems
   conf: ACM SenSys '25
   doi: 10.1145/3715014.3724026
@@ -275,6 +386,13 @@
 - ENTRYTYPE: inproceedings
   ID: CoopSensingDemo
   author: Bo Wu, Jerry Li, Ruoshen Mo, Justin Yue, Dinesh Bharadia, Hang Qiu
+  bibtex: "@inproceedings{CoopSensingDemo,\n  author = {Wu, Bo and Li, Jerry and Mo,\
+    \ Ruoshen and Yue, Justin and Bharadia, Dinesh and Qiu, Hang},\n  title = {Demo\
+    \ Abstract: Cooperative Multi-modal Sensing},\n  booktitle = {Proceedings of the\
+    \ 23rd ACM Conference on Embedded Networked Sensor Systems},\n  series = {ACM\
+    \ SenSys '25},\n  publisher = {ACM},\n  year = {2025},\n  month = {05},\n  pages\
+    \ = {712\u2013713},\n  doi = {10.1145/3715014.3724372},\n  url = {https://doi.org/10.1145/3715014.3724372}\n\
+    }"
   booktitle: Proceedings of the 23rd ACM Conference on Embedded Networked Sensor Systems
   conf: ACM SenSys '25
   doi: 10.1145/3715014.3724372
@@ -289,6 +407,13 @@
   ID: CMP
   author: Zehao Wang, Yuping Wang, Zhuoyuan Wu, Hengbo Ma, Zhaowei Li, Hang Qiu, Jiachen
     Li
+  bibtex: "@article{CMP,\n  title = {CMP: Cooperative Motion Prediction with Multi-Agent\
+    \ Communication},\n  author = {Wang, Zehao and Wang, Yuping and Wu, Zhuoyuan and\
+    \ Ma, Hengbo and Li, Zhaowei and Qiu, Hang and Li, Jiachen},\n  journal = {IEEE\
+    \ Robotics and Automation Letters},\n  year = {2025},\n  month = {03},\n  volume\
+    \ = {},\n  number = {},\n  pages = {1-8},\n  doi = {10.1109/LRA.2025.3546862},\n\
+    \  publisher = {IEEE},\n  url = {https://arxiv.org/pdf/2403.17916},\n  series\
+    \ = {IEEE RA-L}\n}"
   code: https://github.com/tasl-lab/CMP/
   conf: IEEE RA-L
   demo: https://www.youtube.com/watch?v=9y3ybSUqmO4
@@ -315,6 +440,15 @@
   ID: replayar
   address: New York, NY, USA
   author: Zijian Huang, Cary Shu, Hang Qiu, Jiasi Chen
+  bibtex: "@inproceedings{replayar,\n  author = {Huang, Zijian and Shu, Cary and Qiu,\
+    \ Hang and Chen, Jiasi},\n  title = {ReplayAR: A Tool for Visual Evaluation of\
+    \ Mixed Reality},\n  year = {2024},\n  month = {11},\n  isbn = {9798400704895},\n\
+    \  publisher = {Association for Computing Machinery},\n  address = {New York,\
+    \ NY, USA},\n  url = {https://doi.org/10.1145/3636534.3696213},\n  doi = {10.1145/3636534.3696213},\n\
+    \  booktitle = {Proceedings of the 30th Annual International Conference on Mobile\
+    \ Computing and Networking},\n  pages = {2106\u20132112},\n  numpages = {7},\n\
+    \  location = {Washington D.C., DC, USA},\n  series = {ACM MobiCom '24, ImmerCom\
+    \ Workshop}\n}"
   booktitle: Proceedings of the 30th Annual International Conference on Mobile Computing
     and Networking
   code: https://github.com/mavens-lab/replayAR
@@ -354,6 +488,16 @@
   address: New York, NY, USA
   author: Ruiyang Zhu, Xiao Zhu, Anlan Zhang, Xumiao Zhang, Jiachen Sun, Feng Qian,
     Hang Qiu, Z. Morley Mao, Myungjin Lee
+  bibtex: "@inproceedings{Harbor,\n  author = {Zhu, Ruiyang and Zhu, Xiao and Zhang,\
+    \ Anlan and Zhang, Xumiao and Sun, Jiachen and Qian, Feng and Qiu, Hang and Mao,\
+    \ Z. Morley and Lee, Myungjin},\n  title = {Boosting Collaborative Vehicular Perception\
+    \ on the Edge with Vehicle-to-Vehicle Communication},\n  year = {2024},\n  month\
+    \ = {11},\n  isbn = {9798400706974},\n  publisher = {Association for Computing\
+    \ Machinery},\n  address = {New York, NY, USA},\n  url = {https://doi.org/10.1145/3666025.3699328},\n\
+    \  doi = {10.1145/3666025.3699328},\n  booktitle = {Proceedings of the 22nd ACM\
+    \ Conference on Embedded Networked Sensor Systems},\n  pages = {141\u2013154},\n\
+    \  numpages = {14},\n  location = {Hangzhou, China},\n  series = {ACM SenSys '24}\n\
+    }"
   booktitle: Proceedings of the 22nd ACM Conference on Embedded Networked Sensor Systems
   conf: ACM SenSys '24
   doi: 10.1145/3666025.3699328
@@ -375,6 +519,12 @@
   ID: ELM
   author: Yunsong Zhou, Linyan Huang, Qingwen Bu, Jia Zeng, Tianyu Li, Hang Qiu, Hongzi
     Zhu, Minyi Guo, Yu Qiao, Hongyang Li
+  bibtex: "@inproceedings{ELM,\n  title = {Embodied Understanding of Driving Scenarios},\n\
+    \  author = {Zhou, Yunsong and Huang, Linyan and Bu, Qingwen and Zeng, Jia and\
+    \ Li, Tianyu and Qiu, Hang and Zhu, Hongzi and Guo, Minyi and Qiao, Yu and Li,\
+    \ Hongyang},\n  booktitle = {Proceedings of The 18th European Conference on Computer\
+    \ Vision},\n  series = {ECCV '24},\n  year = {2024},\n  month = {09},\n  url =\
+    \ {https://arxiv.org/abs/2403.04593}\n}"
   booktitle: Proceedings of The 18th European Conference on Computer Vision
   code: https://github.com/OpenDriveLab/ELM
   conf: ECCV '24
@@ -391,6 +541,13 @@
   ID: pillarattention
   author: Zhengwei Bai, Guoyuan Wu, Matthew J. Barth, Hang Qiu, Yongkang Liu, Emrah
     Akin Sisbot, Kentaro Oguchi
+  bibtex: "@article{pillarattention,\n  author = {Bai, Zhengwei and Wu, Guoyuan and\
+    \ Barth, Matthew J. and Qiu, Hang and Liu, Yongkang and Sisbot, Emrah Akin and\
+    \ Oguchi, Kentaro},\n  journal = {IEEE Internet of Things Journal},\n  title =\
+    \ {Pillar Attention Encoder for Adaptive Cooperative Perception},\n  year = {2024},\n\
+    \  month = {04},\n  volume = {},\n  number = {},\n  pages = {1-1},\n  series =\
+    \ {IOT-J},\n  doi = {10.1109/JIOT.2024.3390552},\n  url = {https://ieeexplore.ieee.org/abstract/document/10504810}\n\
+    }"
   conf: IOT-J
   doi: 10.1109/JIOT.2024.3390552
   journal: IEEE Internet of Things Journal
@@ -410,6 +567,14 @@
   author: Kan Chen, Runzhou Ge, Hang Qiu, Rami Al-Rfou, Charles R. Qi, Xuanyu Zhou,
     Zoey Yang, Scott Ettinger, Pei Sun, Zhaoqi Leng, Mustafa Mustafa, Ivan Bogun,
     Weiyue Wang, Mingxing Tan, Dragomir Anguelov
+  bibtex: "@inproceedings{WOMD-LiDAR,\n  title = {WOMD-LiDAR: Raw Sensor Dataset Benchmark\
+    \ for Motion Forecasting},\n  author = {Kan Chen and Runzhou Ge and Hang Qiu and\
+    \ Rami Al-Rfou and Charles R. Qi and Xuanyu Zhou and Zoey Yang and Scott Ettinger\
+    \ and Pei Sun and Zhaoqi Leng and Mustafa Mustafa and Ivan Bogun and Weiyue Wang\
+    \ and Mingxing Tan and Dragomir Anguelov},\n  year = {2024},\n  month = {05},\n\
+    \  booktitle = {Proceedings of 2024 IEEE International Conference on Robotics\
+    \ and Automation},\n  series = {ICRA '24},\n  url = {https://arxiv.org/abs/2304.03834}\n\
+    }"
   booktitle: Proceedings of 2024 IEEE International Conference on Robotics and Automation
   code: https://github.com/waymo-research/waymo-open-dataset/blob/master/tutorial/tutorial_womd_lidar.ipynb
   conf: ICRA '24
@@ -429,6 +594,11 @@
   ID: FluidML
   archivePrefix: arXiv
   author: Jinjie Liu, Hang Qiu
+  bibtex: "@techreport{FluidML,\n  author = {Liu, Jinjie and Qiu, Hang},\n  title\
+    \ = {FluidML: Fast and Memory Efficient Inference Optimization},\n  institution\
+    \ = {arXiv},\n  year = {2024},\n  month = {11},\n  eprint = {2411.09242},\n  archivePrefix\
+    \ = {arXiv},\n  primaryClass = {cs.LG},\n  doi = {10.48550/arXiv.2411.09242},\n\
+    \  url = {https://arxiv.org/abs/2411.09242}\n}"
   conf: ''
   doi: 10.48550/arXiv.2411.09242
   eprint: '2411.09242'
@@ -441,6 +611,11 @@
 - ENTRYTYPE: inproceedings
   ID: MCAL
   author: Hang Qiu, Krishna Chintalapudi, Ramesh Govindan
+  bibtex: "@inproceedings{MCAL,\n  title = {MCAL: Minimum Cost Human-Machine Active\
+    \ Labeling},\n  author = {Qiu, Hang and Chintalapudi, Krishna and Govindan, Ramesh},\n\
+    \  booktitle = {Proceedings of the Eleventh International Conference on Learning\
+    \ Representations},\n  year = {2023},\n  month = {05},\n  url = {https://arxiv.org/abs/2006.13999},\n\
+    \  series = {ICLR '23}\n}"
   booktitle: Proceedings of the Eleventh International Conference on Learning Representations
   code: https://github.com/hangqiu/MCAL
   conf: ICLR '23
@@ -458,6 +633,15 @@
   articleno: '28'
   author: Pradipta Ghosh, Xiaochen Liu, Hang Qiu, Marcos A. M. Vieira, Gaurav S. Sukhatme,
     Ramesh Govindan
+  bibtex: "@article{CamLoc,\n  author = {Ghosh, Pradipta and Liu, Xiaochen and Qiu,\
+    \ Hang and Vieira, Marcos A. M. and Sukhatme, Gaurav S. and Govindan, Ramesh},\n\
+    \  title = {Sensing the Sensor: Estimating Camera Properties with Minimal Information},\n\
+    \  year = {2022},\n  issue_date = {May 2022},\n  publisher = {Association for\
+    \ Computing Machinery},\n  address = {New York, NY, USA},\n  volume = {18},\n\
+    \  number = {2},\n  issn = {1550-4859},\n  url = {https://doi.org/10.1145/3508393},\n\
+    \  doi = {10.1145/3508393},\n  journal = {ACM Transactions on Sensor Networks},\n\
+    \  month = {02},\n  articleno = {28},\n  numpages = {26},\n  series = {TOSN '22}\n\
+    }"
   conf: TOSN '22
   doi: 10.1145/3508393
   img: CamLoc.png
@@ -477,6 +661,12 @@
 - ENTRYTYPE: inproceedings
   ID: Coopernaut
   author: Hang Qiu*, Jiaxun Cui*, Dian Chen, Peter Stone, Yuke Zhu
+  bibtex: "@inproceedings{Coopernaut,\n  title = {Coopernaut: End-to-End Driving with\
+    \ Cooperative Perception for Networked Vehicles},\n  author = {Hang Qiu and Jiaxun\
+    \ Cui and Dian Chen and Peter Stone and Yuke Zhu},\n  booktitle = {Proceedings\
+    \ of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n  series\
+    \ = {CVPR '22},\n  month = {06},\n  year = {2022},\n  url = {https://arxiv.org/abs/2205.02222}\n\
+    }"
   booktitle: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern
     Recognition
   code: https://github.com/UT-Austin-RPL/Coopernaut
@@ -496,6 +686,12 @@
   ID: AutoCast
   author: Hang Qiu, Pohan Huang, Namo Asavisanu, Xiaochen Liu, Konstantinos Psounis,
     Ramesh Govindan
+  bibtex: "@inproceedings{AutoCast,\n  title = {AutoCast: Scalable Infrastructure-less\
+    \ Cooperative Perception for Distributed Collaborative Driving},\n  author = {Hang\
+    \ Qiu and Pohan Huang and Namo Asavisanu and Xiaochen Liu and Konstantinos Psounis\
+    \ and Ramesh Govindan},\n  year = {2022},\n  month = {06},\n  url = {https://arxiv.org/abs/2112.14947},\n\
+    \  booktitle = {Proceedings of the 16th Annual International Conference on Mobile\
+    \ Systems, Applications, and Services},\n  series = {ACM MobiSys '22}\n}"
   booktitle: Proceedings of the 16th Annual International Conference on Mobile Systems,
     Applications, and Services
   code: https://github.com/hangqiu/AutoCast
@@ -516,6 +712,12 @@
   ID: ML-EXray
   author: Hang Qiu, Ioanna Vavelidou, Jian Li, Evgenya Pergament, Pete Warden, Sandeep
     Chinchali, Zain Asgar, Sachin Katti
+  bibtex: "@inproceedings{ML-EXray,\n  title = {ML-EXray: Visibility into ML Deployment\
+    \ on the Edge},\n  author = {Hang Qiu and Ioanna Vavelidou and Jian Li and Evgenya\
+    \ Pergament and Pete Warden and Sandeep Chinchali and Zain Asgar and Sachin Katti},\n\
+    \  year = {2022},\n  month = {08},\n  url = {https://arxiv.org/abs/2111.04779},\n\
+    \  booktitle = {Proceedings of Machine Learning and Systems},\n  series = {MLSys\
+    \ '22}\n}"
   booktitle: Proceedings of Machine Learning and Systems
   code: https://github.com/hangqiu/ML-EXray
   conf: MLSys '22
@@ -534,6 +736,13 @@
   ID: TMC22
   author: Kristina Sorensen Wheatman, Fidan Mehmeti, Mark Mahon, Hang Qiu, Kevin S.
     Chan, Thomas F. La Porta
+  bibtex: "@article{TMC22,\n  author = {Wheatman, Kristina Sorensen and Mehmeti, Fidan\
+    \ and Mahon, Mark and Qiu, Hang and Chan, Kevin S. and La Porta, Thomas F.},\n\
+    \  journal = {IEEE Transactions on Mobile Computing},\n  title = {Optimal Resource\
+    \ Allocation for Crowdsourced Image Processing},\n  series = {IEEE TMC},\n  year\
+    \ = {2022},\n  month = {06},\n  url = {https://ieeexplore.ieee.org/abstract/document/9795060},\n\
+    \  volume = {},\n  number = {},\n  pages = {1-15},\n  doi = {10.1109/TMC.2022.3182317}\n\
+    }"
   conf: IEEE TMC
   doi: 10.1109/TMC.2022.3182317
   img: secon20.png
@@ -548,24 +757,32 @@
   year: '2022'
 - ENTRYTYPE: software
   ID: mlexray_git
+  bibtex: "@software{mlexray_git,\n  title = {ML-EXray Github},\n  url = {https://github.com/hangqiu/ML-EXray},\n\
+    \  year = {2022}\n}"
   conf: ''
   title: ML-EXray Github
   url: https://github.com/hangqiu/ML-EXray
   year: '2022'
 - ENTRYTYPE: software
   ID: coopernaut_git
+  bibtex: "@software{coopernaut_git,\n  title = {Coopernaut Github},\n  url = {https://github.com/UT-Austin-RPL/Coopernaut},\n\
+    \  year = {2022}\n}"
   conf: ''
   title: Coopernaut Github
   url: https://github.com/UT-Austin-RPL/Coopernaut
   year: '2022'
 - ENTRYTYPE: software
   ID: coopernaut_web_data
+  bibtex: "@software{coopernaut_web_data,\n  title = {Coopernaut Website and Dataset},\n\
+    \  url = {https://ut-austin-rpl.github.io/Coopernaut/},\n  year = {2022}\n}"
   conf: ''
   title: Coopernaut Website and Dataset
   url: https://ut-austin-rpl.github.io/Coopernaut/
   year: '2022'
 - ENTRYTYPE: software
   ID: autocast_git
+  bibtex: "@software{autocast_git,\n  title = {AutoCast Github},\n  url = {https://github.com/hangqiu/AutoCast},\n\
+    \  year = {2022}\n}"
   conf: ''
   title: AutoCast Github
   url: https://github.com/hangqiu/AutoCast
@@ -575,6 +792,13 @@
   archivePrefix: arXiv
   author: Manabu Nakanoya, Junha Im, Hang Qiu, Sachin Katti, Marco Pavone, Sandeep
     Chinchali
+  bibtex: "@techreport{PFLDriver,\n  author = {Nakanoya, Manabu and Im, Junha and\
+    \ Qiu, Hang and Katti, Sachin and Pavone, Marco and Chinchali, Sandeep},\n  title\
+    \ = {Personalized Federated Learning of Driver Prediction Models for Autonomous\
+    \ Driving},\n  institution = {arXiv},\n  year = {2021},\n  month = {12},\n  eprint\
+    \ = {2112.00956},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.LG},\n  doi\
+    \ = {10.48550/arXiv.2112.00956},\n  url = {https://arxiv.org/abs/2112.00956}\n\
+    }"
   conf: ''
   doi: 10.48550/arXiv.2112.00956
   eprint: '2112.00956'
@@ -587,6 +811,8 @@
   year: '2021'
 - ENTRYTYPE: software
   ID: mlexray_pip
+  bibtex: "@software{mlexray_pip,\n  title = {ML-EXray Python package},\n  url = {https://test.pypi.org/project/MLEXray/},\n\
+    \  year = {2021}\n}"
   conf: ''
   title: ML-EXray Python package
   url: https://test.pypi.org/project/MLEXray/
@@ -595,6 +821,11 @@
   ID: ghosh2020localizing
   author: Pradipta Ghosh, Xiaochen Liu, Hang Qiu, Marcos AM Vieira, Gaurav S Sukhatme,
     Ramesh Govindan
+  bibtex: "@techreport{ghosh2020localizing,\n  title = {On Localizing a Camera from\
+    \ a Single Image},\n  author = {Ghosh, Pradipta and Liu, Xiaochen and Qiu, Hang\
+    \ and Vieira, Marcos AM and Sukhatme, Gaurav S and Govindan, Ramesh},\n  url =\
+    \ {https://arxiv.org/abs/2003.10664},\n  year = {2020},\n  month = {03},\n  institution\
+    \ = {ArXiv}\n}"
   conf: ''
   institution: ArXiv
   month: '03'
@@ -605,6 +836,13 @@
   ID: CarMap
   address: Santa Clara, CA
   author: Fawad Ahmad, Hang Qiu, Ray Eells, Fan Bai, Ramesh Govindan
+  bibtex: "@inproceedings{CarMap,\n  author = {Fawad Ahmad and Hang Qiu and Ray Eells\
+    \ and Fan Bai and Ramesh Govindan},\n  title = {CarMap: Fast 3D Feature Map Updates\
+    \ for Automobiles},\n  booktitle = {Proceedings of the 17th Symposium on Networked\
+    \ Systems Design and Implementation},\n  year = {2020},\n  series = {USENIX NSDI\
+    \ '20},\n  isbn = {978-1-939133-13-7},\n  address = {Santa Clara, CA},\n  pages\
+    \ = {1063--1081},\n  url = {https://www.usenix.org/system/files/nsdi20-paper-ahmad.pdf},\n\
+    \  publisher = {USENIX} Association,\n  month = {02}\n}"
   booktitle: Proceedings of the 17th Symposium on Networked Systems Design and Implementation
   code: https://github.com/USC-NSL/CarMap
   conf: USENIX NSDI '20
@@ -624,6 +862,14 @@
   ID: FedML
   author: Chaoyang He, Songze Li, Jinhyun So, Mi Zhang, Hongyi Wang, Xiaoyang Wang,
     Praneeth Vepakomma, Abhishek Singh, Hang Qiu, Li Shen,  others
+  bibtex: "@inproceedings{FedML,\n  title = {FedML: A Research Library and Benchmark\
+    \ for Federated Machine Learning},\n  author = {He, Chaoyang and Li, Songze and\
+    \ So, Jinhyun and Zhang, Mi and Wang, Hongyi and Wang, Xiaoyang and Vepakomma,\
+    \ Praneeth and Singh, Abhishek and Qiu, Hang and Shen, Li and others},\n  booktitle\
+    \ = {Proceedings of the 34th Conference on Neural Information Processing Systems\
+    \ (NeurIPS '20), Workshop on Scalability, Privacy, and Security in Federated Learning},\n\
+    \  series = {NeurIPS, SpicyFL '20},\n  year = {2020},\n  month = {12},\n  url\
+    \ = {https://arxiv.org/abs/2007.13518}\n}"
   booktitle: Proceedings of the 34th Conference on Neural Information Processing Systems
     (NeurIPS '20), Workshop on Scalability, Privacy, and Security in Federated Learning
   code: https://github.com/FedML-AI/FedML
@@ -642,6 +888,13 @@
   ID: wheatman2020optimal
   author: Kristina Sorensen Wheatman, Fidan Mehmeti, Mark Mahon, Hang Qiu, Kevin Chan,
     Thomas La Porta
+  bibtex: "@inproceedings{wheatman2020optimal,\n  title = {Optimal Resource Allocation\
+    \ for Crowdsourced Image Processing},\n  author = {Wheatman, Kristina Sorensen\
+    \ and Mehmeti, Fidan and Mahon, Mark and Qiu, Hang and Chan, Kevin and La Porta,\
+    \ Thomas},\n  booktitle = {Proceedings of the 17th Annual IEEE International Conference\
+    \ on Sensing, Communication, and Networking},\n  pages = {1--9},\n  year = {2020},\n\
+    \  month = {06},\n  organization = {IEEE},\n  series = {IEEE SECON '20},\n  url\
+    \ = {https://ieeexplore.ieee.org/abstract/document/9158417}\n}"
   booktitle: Proceedings of the 17th Annual IEEE International Conference on Sensing,
     Communication, and Networking
   conf: IEEE SECON '20
@@ -655,6 +908,11 @@
 - ENTRYTYPE: patent
   ID: carmap20
   author: Fawad Ahmad, Hang Qiu, Ramesh Govindan, Donald K Grimm, Fan Bai
+  bibtex: "@patent{carmap20,\n  title = {Method and Apparatus for a Context-aware\
+    \ Crowd-sourced Sparse High Definition Map},\n  author = {Ahmad, Fawad and Qiu,\
+    \ Hang and Govindan, Ramesh and Grimm, Donald K and Bai, Fan},\n  booktitle =\
+    \ {US20200278217 / CN111638536 / DE102020102725},\n  url = {https://patents.google.com/patent/US20200278217A1/en},\n\
+    \  year = {2020},\n  month = {09}\n}"
   booktitle: US20200278217 / CN111638536 / DE102020102725
   conf: US20200278217 / CN111638536 / DE102020102725
   month: 09
@@ -665,18 +923,24 @@
   year: '2020'
 - ENTRYTYPE: software
   ID: fourseasons_code
+  bibtex: "@software{fourseasons_code,\n  title = {FourSeasons Dataset and Benchmark},\n\
+    \  url = {https://trafficcamdataset.wordpress.com/},\n  year = {2020}\n}"
   conf: ''
   title: FourSeasons Dataset and Benchmark
   url: https://trafficcamdataset.wordpress.com/
   year: '2020'
 - ENTRYTYPE: software
   ID: satyam_code
+  bibtex: "@software{satyam_code,\n  title = {Satyam Github},\n  url = {https://github.com/satyamresearch/satyam},\n\
+    \  year = {2020}\n}"
   conf: ''
   title: Satyam Github
   url: https://github.com/satyamresearch/satyam
   year: '2020'
 - ENTRYTYPE: software
   ID: CarMap_code
+  bibtex: "@software{CarMap_code,\n  title = {CarMap Github},\n  url = {https://github.com/USC-NSL/CarMap},\n\
+    \  year = {2020}\n}"
   conf: ''
   title: CarMap Github
   url: https://github.com/USC-NSL/CarMap
@@ -685,6 +949,14 @@
   ID: avr_getmobile
   address: New York, NY, USA
   author: Hang Qiu, Fawad Ahmad, Fan Bai, Marco Gruteser, Ramesh Govindan
+  bibtex: "@inbook{avr_getmobile,\n  author = {Qiu, Hang and Ahmad, Fawad and Bai,\
+    \ Fan and Gruteser, Marco and Govindan, Ramesh},\n  title = {Augmented Vehicular\
+    \ Reality: Enabling Extended Vision for Future Automobiles},\n  year = {2019},\n\
+    \  issue_date = {December 2018},\n  publisher = {Association for Computing Machinery},\n\
+    \  address = {New York, NY, USA},\n  volume = {22},\n  number = {4},\n  issn =\
+    \ {2375-0529},\n  url = {https://doi.org/10.1145/3325867.3325880},\n  doi = {10.1145/3325867.3325880},\n\
+    \  booktitle = {GetMobile: Mobile Comp. and Comm.},\n  month = {05},\n  pages\
+    \ = {30\u201334},\n  numpages = {5}\n}"
   booktitle: 'GetMobile: Mobile Comp. and Comm.'
   conf: 'GetMobile: Mobile Comp. and Comm.'
   doi: 10.1145/3325867.3325880
@@ -703,6 +975,10 @@
 - ENTRYTYPE: patent
   ID: hdmap19
   author: Fawad Ahmad, Hang Qiu, Fan Bai, Ramesh Govindan
+  bibtex: "@patent{hdmap19,\n  title = {Crowd-sensed Point Cloud Map},\n  author =\
+    \ {Ahmad, Fawad and Qiu, Hang and Bai, Fan and Govindan, Ramesh},\n  booktitle\
+    \ = {US20190266748 / CN110186467 / DE102019104482},\n  url = {https://patents.google.com/patent/US10529089B2/en},\n\
+    \  year = {2019},\n  month = {08}\n}"
   booktitle: US20190266748 / CN110186467 / DE102019104482
   conf: US20190266748 / CN110186467 / DE102019104482
   month: 08
@@ -713,6 +989,12 @@
 - ENTRYTYPE: inbook
   ID: ahmad2018quicksketch
   author: Fawad Ahmad, Hang Qiu, Xiaochen Liu, Fan Bai, Ramesh Govindan
+  bibtex: "@inbook{ahmad2018quicksketch,\n  title = {QuickSketch: Building 3D Representations\
+    \ in Unknown Environments using Crowdsourcing},\n  author = {Ahmad, Fawad and\
+    \ Qiu, Hang and Liu, Xiaochen and Bai, Fan and Govindan, Ramesh},\n  booktitle\
+    \ = {21st International Conference on Information Fusion (Fusion '18)},\n  pages\
+    \ = {2314--2321},\n  year = {2018},\n  month = {07},\n  organization = {IEEE},\n\
+    \  url = {https://ieeexplore.ieee.org/abstract/document/8455437/}\n}"
   booktitle: 21st International Conference on Information Fusion (Fusion '18)
   conf: 21st International Conference on Information Fusion (Fusion '18)
   month: '07'
@@ -725,6 +1007,14 @@
   ID: AVR
   address: New York, NY, USA
   author: Hang Qiu, Fawad Ahmad, Fan Bai, Marco Gruteser, Ramesh Govindan
+  bibtex: "@inproceedings{AVR,\n  author = {Qiu, Hang and Ahmad, Fawad and Bai, Fan\
+    \ and Gruteser, Marco and Govindan, Ramesh},\n  title = {AVR: Augmented Vehicular\
+    \ Reality},\n  year = {2018},\n  month = {06},\n  isbn = {9781450357203},\n  publisher\
+    \ = {Association for Computing Machinery},\n  address = {New York, NY, USA},\n\
+    \  url = {https://doi.org/10.1145/3210240.3210319},\n  doi = {10.1145/3210240.3210319},\n\
+    \  booktitle = {Proceedings of the 16th Annual International Conference on Mobile\
+    \ Systems, Applications, and Services},\n  pages = {81\u201395},\n  numpages =\
+    \ {15},\n  location = {Munich, Germany},\n  series = {ACM MobiSys '18}\n}"
   booktitle: Proceedings of the 16th Annual International Conference on Mobile Systems,
     Applications, and Services
   code: https://github.com/hangqiu/AVR16
@@ -751,6 +1041,14 @@
   ID: qiu2018kestrel
   author: Hang Qiu, Xiaochen Liu, Swati Rallapalli, Archith J Bency, Kevin Chan, Rahul
     Urgaonkar, BS Manjunath, Ramesh Govindan
+  bibtex: "@inproceedings{qiu2018kestrel,\n  title = {Kestrel: Video analytics for\
+    \ augmented multi-camera vehicle tracking},\n  author = {Qiu, Hang and Liu, Xiaochen\
+    \ and Rallapalli, Swati and Bency, Archith J and Chan, Kevin and Urgaonkar, Rahul\
+    \ and Manjunath, BS and Govindan, Ramesh},\n  booktitle = {Proceedings of the\
+    \ 3rd IEEE/ACM International Conference on Internet-of-Things Design and Implementation},\n\
+    \  series = {IEEE/ACM IoTDI '18},\n  pages = {48--59},\n  year = {2018},\n  month\
+    \ = {04},\n  organization = {IEEE},\n  url = {https://ieeexplore.ieee.org/abstract/document/8366976}\n\
+    }"
   booktitle: Proceedings of the 3rd IEEE/ACM International Conference on Internet-of-Things
     Design and Implementation
   conf: IEEE/ACM IoTDI '18
@@ -768,6 +1066,13 @@
   ID: lee2018tracking
   author: Jongdeog Lee, Tarek Abdelzaher, Hang Qiu, Ramesh Govindan, Kelvin Marcus,
     Reginald Hobbs, Niranjan Suri, Will Dron
+  bibtex: "@inproceedings{lee2018tracking,\n  title = {On Tracking Realistic Targets\
+    \ in a Megacity with Contested Air and Spectrum Access},\n  author = {Lee, Jongdeog\
+    \ and Abdelzaher, Tarek and Qiu, Hang and Govindan, Ramesh and Marcus, Kelvin\
+    \ and Hobbs, Reginald and Suri, Niranjan and Dron, Will},\n  year = {2018},\n\
+    \  month = {10},\n  booktitle = {Proceedings of the 37th Military Communications\
+    \ Conference},\n  series = {MILCOM '18},\n  url = {https://ieeexplore.ieee.org/abstract/document/8599773}\n\
+    }"
   booktitle: Proceedings of the 37th Military Communications Conference
   conf: MILCOM '18
   month: '10'
@@ -779,6 +1084,11 @@
 - ENTRYTYPE: patent
   ID: avr18
   author: Hang Qiu, Ramesh Govindan, Marco Gruteser, Fan Bai
+  bibtex: "@patent{avr18,\n  title = {Method and Apparatus of Networked Scene Rendering\
+    \ and Augmentation in Vehicular Environments in Autonomous Driving Systems},\n\
+    \  author = {Qiu, Hang and Govindan, Ramesh and Gruteser, Marco and Bai, Fan},\n\
+    \  booktitle = {US20180261095 / CN108574929 / DE102018105293},\n  url = {https://patents.google.com/patent/US10109198B2/en},\n\
+    \  year = {2018},\n  month = {09}\n}"
   booktitle: US20180261095 / CN108574929 / DE102018105293
   conf: US20180261095 / CN108574929 / DE102018105293
   month: 09
@@ -790,6 +1100,11 @@
 - ENTRYTYPE: techreport
   ID: Satyam_arxiv
   author: Hang Qiu, Krishna Chintalapudi, Ramesh Govindan
+  bibtex: "@techreport{Satyam_arxiv,\n  title = {Satyam: Democratizing Groundtruth\
+    \ for Machine Vision},\n  author = {Qiu, Hang and Chintalapudi, Krishna and Govindan,\
+    \ Ramesh},\n  institution = {Integrated into Microsoft Azure ML. Used by UCSB,\
+    \ USC, UIUC, ARL.},\n  year = {2018},\n  month = {11},\n  url = {https://arxiv.org/abs/1811.03621}\n\
+    }"
   conf: ''
   institution: Integrated into Microsoft Azure ML. Used by UCSB, USC, UIUC, ARL.
   month: '11'
@@ -799,6 +1114,8 @@
   year: '2018'
 - ENTRYTYPE: software
   ID: AVR_code
+  bibtex: "@software{AVR_code,\n  title = {AVR Github},\n  url = {https://github.com/hangqiu/AVR16},\n\
+    \  year = {2018}\n}"
   conf: ''
   title: AVR Github
   url: https://github.com/hangqiu/AVR16
@@ -821,6 +1138,15 @@
   address: New York, NY, USA
   author: Hang Qiu, Fawad Ahmad, Ramesh Govindan, Marco Gruteser, Fan Bai, Gorkem
     Kar
+  bibtex: "@inproceedings{avr_hotmobile,\n  author = {Qiu, Hang and Ahmad, Fawad and\
+    \ Govindan, Ramesh and Gruteser, Marco and Bai, Fan and Kar, Gorkem},\n  title\
+    \ = {Augmented Vehicular Reality: Enabling Extended Vision for Future Vehicles},\n\
+    \  year = {2017},\n  month = {02},\n  isbn = {9781450349079},\n  publisher = {Association\
+    \ for Computing Machinery},\n  address = {New York, NY, USA},\n  url = {https://doi.org/10.1145/3032970.3032976},\n\
+    \  doi = {10.1145/3032970.3032976},\n  booktitle = {Proceedings of the 18th International\
+    \ Workshop on Mobile Computing Systems and Applications},\n  pages = {67\u2013\
+    72},\n  numpages = {6},\n  location = {Sonoma, CA, USA},\n  series = {ACM HotMobile\
+    \ '17}\n}"
   booktitle: Proceedings of the 18th International Workshop on Mobile Computing Systems
     and Applications
   conf: ACM HotMobile '17
@@ -841,6 +1167,13 @@
   ID: ContextSensing
   author: Hang Qiu, Jinzhu Chen, Shubham Jain, Yurong Jiang, Matt McCartney, Gorkem
     Kar, Fan Bai, Donald K Grimm, Marco Gruteser, Ramesh Govindan
+  bibtex: "@article{ContextSensing,\n  title = {Towards Robust Vehicular Context Sensing},\n\
+    \  author = {Qiu, Hang and Chen, Jinzhu and Jain, Shubham and Jiang, Yurong and\
+    \ McCartney, Matt and Kar, Gorkem and Bai, Fan and Grimm, Donald K and Gruteser,\
+    \ Marco and Govindan, Ramesh},\n  journal = {IEEE Transactions on Vehicular Technology},\n\
+    \  volume = {67},\n  number = {3},\n  pages = {1909--1922},\n  year = {2017},\n\
+    \  month = {11},\n  publisher = {IEEE},\n  series = {IEEE TVT},\n  url = {https://ieeexplore.ieee.org/abstract/document/8100990}\n\
+    }"
   conf: IEEE TVT
   data: https://drive.google.com/file/d/16V731K8WYizVcZPywPjKLlGPhsJkW-l4/view?usp=sharing
   img: towards_tvt.png
@@ -860,6 +1193,15 @@
   address: New York, NY, USA
   author: Hang Qiu, Konstantinos Psounis, Giuseppe Caire, Keith M. Chugg, Kaidong
     Wang
+  bibtex: "@inproceedings{cobcast,\n  author = {Qiu, Hang and Psounis, Konstantinos\
+    \ and Caire, Giuseppe and Chugg, Keith M. and Wang, Kaidong},\n  title = {High-Rate\
+    \ WiFi Broadcasting in Crowded Scenarios via Lightweight Coordination of Multiple\
+    \ Access Points},\n  year = {2016},\n  month = {07},\n  isbn = {9781450341844},\n\
+    \  publisher = {Association for Computing Machinery},\n  address = {New York,\
+    \ NY, USA},\n  url = {https://doi.org/10.1145/2942358.2942372},\n  doi = {10.1145/2942358.2942372},\n\
+    \  booktitle = {Proceedings of the 17th ACM International Symposium on Mobile\
+    \ Ad Hoc Networking and Computing},\n  pages = {301\u2013310},\n  numpages = {10},\n\
+    \  location = {Paderborn, Germany},\n  series = {ACM MobiHoc '16}\n}"
   booktitle: Proceedings of the 17th ACM International Symposium on Mobile Ad Hoc
     Networking and Computing
   conf: ACM MobiHoc '16
@@ -898,6 +1240,15 @@
   address: New York, NY, USA
   author: Yurong Jiang, Hang Qiu, Matthew McCartney, Gaurav Sukhatme, Marco Gruteser,
     Fan Bai, Donald Grimm, Ramesh Govindan
+  bibtex: "@inproceedings{CarLoc,\n  author = {Jiang, Yurong and Qiu, Hang and McCartney,\
+    \ Matthew and Sukhatme, Gaurav and Gruteser, Marco and Bai, Fan and Grimm, Donald\
+    \ and Govindan, Ramesh},\n  title = {CARLOC: Precise Positioning of Automobiles},\n\
+    \  year = {2015},\n  month = {11},\n  isbn = {9781450336314},\n  publisher = {Association\
+    \ for Computing Machinery},\n  address = {New York, NY, USA},\n  url = {https://doi.org/10.1145/2809695.2809725},\n\
+    \  doi = {10.1145/2809695.2809725},\n  booktitle = {Proceedings of the 13th ACM\
+    \ Conference on Embedded Networked Sensor Systems},\n  pages = {253\u2013265},\n\
+    \  numpages = {13},\n  location = {Seoul, South Korea},\n  series = {ACM SenSys\
+    \ '15}\n}"
   booktitle: Proceedings of the 13th ACM Conference on Embedded Networked Sensor Systems
   conf: ACM SenSys '15
   doi: 10.1145/2809695.2809725
@@ -919,6 +1270,15 @@
   address: New York, NY, USA
   author: Yurong Jiang, Hang Qiu, Matthew McCartney, William G. J. Halfond, Fan Bai,
     Donald Grimm, Ramesh Govindan
+  bibtex: "@inproceedings{CarLog,\n  author = {Jiang, Yurong and Qiu, Hang and McCartney,\
+    \ Matthew and Halfond, William G. J. and Bai, Fan and Grimm, Donald and Govindan,\
+    \ Ramesh},\n  title = {CARLOG: A Platform for Flexible and Efficient Automotive\
+    \ Sensing},\n  year = {2014},\n  month = {11},\n  isbn = {9781450331432},\n  publisher\
+    \ = {Association for Computing Machinery},\n  address = {New York, NY, USA},\n\
+    \  url = {https://doi.org/10.1145/2668332.2668350},\n  doi = {10.1145/2668332.2668350},\n\
+    \  booktitle = {Proceedings of the 12th ACM Conference on Embedded Network Sensor\
+    \ Systems},\n  pages = {221\u2013235},\n  numpages = {15},\n  location = {Memphis,\
+    \ Tennessee},\n  series = {ACM SenSys '14}\n}"
   booktitle: Proceedings of the 12th ACM Conference on Embedded Network Sensor Systems
   conf: ACM SenSys '14
   doi: 10.1145/2668332.2668350
@@ -939,6 +1299,11 @@
   ID: jiang2013flexible
   author: Yurong Jiang, Hang Qiu, Matthew McCartney, William GJ Halfond, Fan Bai,
     Donald Grimm, Ramesh Govindan
+  bibtex: "@techreport{jiang2013flexible,\n  title = {Flexible and Efficient Sensor\
+    \ Fusion for Automotive Apps},\n  author = {Jiang, Yurong and Qiu, Hang and McCartney,\
+    \ Matthew and Halfond, William GJ and Bai, Fan and Grimm, Donald and Govindan,\
+    \ Ramesh},\n  year = {2013},\n  institution = {Citeseer},\n  url = {http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.723.5267&rep=rep1&type=pdf}\n\
+    }"
   conf: ''
   institution: Citeseer
   title: Flexible and Efficient Sensor Fusion for Automotive Apps
@@ -947,6 +1312,11 @@
 - ENTRYTYPE: inbook
   ID: icm
   author: Xilun Chen, Hang Qiu, Chunzhi Yang
+  bibtex: "@inbook{icm,\n  title = {My Story with ICM},\n  author = {Chen,Xilun and\
+    \ Qiu,Hang and Yang, Chunzhi},\n  booktitle = {UMAP Journal 34.2 \\& 34.3 Summer\
+    \ \\/ Fall 2013 Edition - The 2013 MCM \\/ ICM Contest Edition},\n  year = {2013},\n\
+    \  url = {https://www.comap.com/undergraduate/contests/stories/My_Story_with_ICM.pdf}\n\
+    }"
   booktitle: UMAP Journal 34.2 \& 34.3 Summer \/ Fall 2013 Edition - The 2013 MCM
     \/ ICM Contest Edition
   conf: UMAP Journal 34.2 \& 34.3 Summer \/ Fall 2013 Edition - The 2013 MCM \/ ICM
@@ -958,6 +1328,11 @@
 - ENTRYTYPE: patent
   ID: mrmc
   author: Hang Qiu, Xin Huang, Qi Shi, Xinbing Wang, Jun Tian
+  bibtex: "@patent{mrmc,\n  title = {Greedy Channel-allocation in Multi-radio Multi-channel\
+    \ Multi-hop Wireless Network},\n  author = {Qiu, Hang and Huang, Xin and Shi,\
+    \ Qi and Wang, Xinbing and Tian, Jun},\n  booktitle = {Patent: CN103634846},\n\
+    \  url = {https://patents.google.com/patent/CN103634846B/ko},\n  year = {2012},\n\
+    \  month = {08}\n}"
   booktitle: 'Patent: CN103634846'
   conf: 'Patent: CN103634846'
   month: 08
@@ -969,6 +1344,11 @@
   ID: xin12
   author: Xin Huang, Xinxin Feng, Hang Qiu, Gaofei Sun, Xiaohua Tian, Feng Yang, Xinbing
     Wang
+  bibtex: "@patent{xin12,\n  title = {Energy-efficient Cooperative Sensing Schedule\
+    \ for Heterogeneous Users in Cognitive Radio Network},\n  author = {Huang, Xin\
+    \ and Feng,Xinxin and Qiu, Hang and Sun,Gaofei and Tian,Xiaohua and Yang,Feng\
+    \ and Wang, Xinbing},\n  booktitle = {Patent: CN102905381},\n  url = {https://patents.google.com/patent/CN102905381B/tr},\n\
+    \  year = {2012},\n  month = {09}\n}"
   booktitle: 'Patent: CN102905381'
   conf: 'Patent: CN102905381'
   month: 09
@@ -979,6 +1359,10 @@
 - ENTRYTYPE: patent
   ID: wax_12
   author: Hang Qiu, Xin Huang
+  bibtex: "@patent{wax_12,\n  title = {Automatic Line-tracking Floor Waxing Machine},\n\
+    \  author = {Qiu, Hang and Huang, Xin},\n  booktitle = {Patent: CN202458213},\n\
+    \  url = {http://cisip.org.cn/portal/patentDetail/CN201220102332.7.html},\n  year\
+    \ = {2011}\n}"
   booktitle: 'Patent: CN202458213'
   conf: 'Patent: CN202458213'
   title: Automatic Line-tracking Floor Waxing Machine
