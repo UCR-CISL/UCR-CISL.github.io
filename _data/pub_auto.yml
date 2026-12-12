@@ -4,8 +4,8 @@
   author: Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, Umar Iqbal,
     Jiefeng Li, Jingrui Yu, Chirag Majithia, Aleksandr Efitorov, Xinghao Zhu, Huihua
     Zhao, Jan Kautz, Yan Chang, Soha Pouya, Stan Birchfield, Hesam Rabeti, Bowen Wen
-  bibtex: "@techreport{FORMHOI,\n  title = {FORM-HOI}: A Large-Scale {4D} Dataset\
-    \ and Markerless Pipeline for Human-Object Interactions,\n  author = {Daniel Zou\
+  bibtex: "@techreport{FORMHOI,\n  title = {FORM-HOI: A Large-Scale 4D Dataset and\
+    \ Markerless Pipeline for Human-Object Interactions},\n  author = {Daniel Zou\
     \ and Shalin Jain and Xianghui Xie and Ziqiang Huang and Hang Qiu and Umar Iqbal\
     \ and Jiefeng Li and Jingrui Yu and Chirag Majithia and Aleksandr Efitorov and\
     \ Xinghao Zhu and Huihua Zhao and Jan Kautz and Yan Chang and Soha Pouya and Stan\
@@ -20,7 +20,7 @@
   month: '12'
   primaryClass: cs.CV
   tag: PAI
-  title: '{FORM-HOI}: A Large-Scale {4D} Dataset and Markerless Pipeline for Human-Object
+  title: 'FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object
     Interactions'
   url: https://arxiv.org/abs/2612.15683
   web: https://nvidia-isaac.github.io/FORM-HOI/
@@ -869,7 +869,7 @@
     \ Systems Design and Implementation},\n  year = {2020},\n  series = {USENIX NSDI\
     \ '20},\n  isbn = {978-1-939133-13-7},\n  address = {Santa Clara, CA},\n  pages\
     \ = {1063--1081},\n  url = {https://www.usenix.org/system/files/nsdi20-paper-ahmad.pdf},\n\
-    \  publisher = {USENIX} Association,\n  month = {02}\n}"
+    \  publisher = {{USENIX} Association},\n  month = {02}\n}"
   booktitle: Proceedings of the 17th Symposium on Networked Systems Design and Implementation
   code: https://github.com/USC-NSL/CarMap
   conf: USENIX NSDI '20
