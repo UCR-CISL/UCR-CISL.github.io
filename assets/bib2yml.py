@@ -37,8 +37,9 @@ def entry_to_bibtex(entry):
         if f.key.lower() == 'author':
             # Drop equal-contribution markers (e.g. "Bo Wu*") from citations.
             value = re.sub(r'\s*\*+(?=\s+and\b|\s*[}"]?$)', '', value)
-        if not (value.startswith('{') or value.startswith('"')):
-            value = '{' + value + '}'
+        # The raw value never carries its outer delimiters, so always wrap it;
+        # a value such as "{FORM-HOI}: ..." starts with an inner brace group.
+        value = '{' + value + '}'
         lines.append('  %s = %s%s' % (f.key, value, ',' if i < len(fields) - 1 else ''))
     lines.append('}')
     return '\n'.join(lines)
