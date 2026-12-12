@@ -1,4 +1,31 @@
 - ENTRYTYPE: techreport
+  ID: FORMHOI
+  archivePrefix: arXiv
+  author: Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, Umar Iqbal,
+    Jiefeng Li, Jingrui Yu, Chirag Majithia, Aleksandr Efitorov, Xinghao Zhu, Huihua
+    Zhao, Jan Kautz, Yan Chang, Soha Pouya, Stan Birchfield, Hesam Rabeti, Bowen Wen
+  bibtex: "@techreport{FORMHOI,\n  title = {FORM-HOI}: A Large-Scale {4D} Dataset\
+    \ and Markerless Pipeline for Human-Object Interactions,\n  author = {Daniel Zou\
+    \ and Shalin Jain and Xianghui Xie and Ziqiang Huang and Hang Qiu and Umar Iqbal\
+    \ and Jiefeng Li and Jingrui Yu and Chirag Majithia and Aleksandr Efitorov and\
+    \ Xinghao Zhu and Huihua Zhao and Jan Kautz and Yan Chang and Soha Pouya and Stan\
+    \ Birchfield and Hesam Rabeti and Bowen Wen},\n  institution = {NVIDIA},\n  year\
+    \ = {2026},\n  month = {12},\n  eprint = {2612.15683},\n  archivePrefix = {arXiv},\n\
+    \  primaryClass = {cs.CV},\n  url = {https://arxiv.org/abs/2612.15683}\n}"
+  conf: ''
+  data: https://huggingface.co/datasets/nvidia/form-hoi
+  eprint: '2612.15683'
+  img: formhoi.gif
+  institution: NVIDIA
+  month: '12'
+  primaryClass: cs.CV
+  tag: PAI
+  title: '{FORM-HOI}: A Large-Scale {4D} Dataset and Markerless Pipeline for Human-Object
+    Interactions'
+  url: https://arxiv.org/abs/2612.15683
+  web: https://nvidia-isaac.github.io/FORM-HOI/
+  year: '2026'
+- ENTRYTYPE: techreport
   ID: EgoHand
   archivePrefix: arXiv
   author: Chao-Yeh Chen, Tiffany Chen, Lin Duan, Tianyi Hu, Yu-Hsiang Huang, Umar
