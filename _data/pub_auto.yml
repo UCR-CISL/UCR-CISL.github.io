@@ -15,6 +15,7 @@
   conf: ''
   data: https://huggingface.co/datasets/nvidia/form-hoi
   eprint: '2612.15683'
+  hfdl: https://huggingface.co/datasets/nvidia/form-hoi
   img: formhoi.gif
   institution: NVIDIA
   month: '12'
