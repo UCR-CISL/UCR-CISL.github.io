@@ -3,7 +3,7 @@
     <div class="pubimg"><strong><span style="color:#000080;">Cooperative Autonomy </span></strong></div>
     <div class="pubentry">
     {% for pub in site.data.pub_auto %}
-        {% if pub.tag == "CA" %}
+        {% if pub.tag == "CA" and pub.ENTRYTYPE != "misc" %}
             &#9679;&nbsp;<em>{{ pub.ID }}&nbsp;(<a href="{{ pub.url }}">{{ pub.series }}</a>) &nbsp; </em>
         {% endif %}
     {% endfor %}
@@ -14,7 +14,7 @@
     <div class="pubimg"><strong><span style="color:#000080;">Physical AI </span></strong></div>
     <div class="pubentry">
     {% for pub in site.data.pub_auto %}
-        {% if pub.tag == "PAI" %}
+        {% if pub.tag == "PAI" and pub.ENTRYTYPE != "misc" %}
             &#9679;&nbsp;<em>{{ pub.ID }}&nbsp;(<a href="{{ pub.url }}">{{ pub.series }}</a>) &nbsp;</em>
         {% endif %}
     {% endfor %}
@@ -25,7 +25,7 @@
     <div class="pubimg"><strong><span style="color:#000080;">System for Edge ML </span></strong></div>
     <div class="pubentry">
     {% for pub in site.data.pub_auto %}
-        {% if pub.tag == "mlsys" %}
+        {% if pub.tag == "mlsys" and pub.ENTRYTYPE != "misc" %}
             &#9679;&nbsp;<em>{{ pub.ID }}&nbsp;(<a href="{{ pub.url }}">{{ pub.series }}</a>) &nbsp;</em>
         {% endif %}
     {% endfor %}
