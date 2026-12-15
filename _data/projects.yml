@@ -13,7 +13,7 @@
   web: https://aashi.center-of-excellence.ucr.edu/aashi
   description: DOD Center of Excellence building autonomous, secure, self-organizing heterogeneous networked systems for dynamic tactical environments.
 
-- name: ConnectedAirbag
-  avatar: connectedairbag.svg
+- name: NG-AID
+  avatar: ngaid.svg
   web: https://cisl.ucr.edu/SS4A/
   description: USDOT Safe Streets and Roads for All demonstration of AI-driven post-crash care, from airbag deployment to Drones as First Responders.
