@@ -50,7 +50,14 @@ def add_new_articles(bibdbs, bibtex_by_key=None):
 
     yml = open(output_dir, 'w')
     output_lines = []
-    bibdbs = sorted(bibdbs, key=lambda pub: pub['year'], reverse=True)
+    # Newest first by year, then month (entries without a month sort last
+    # within their year).
+    def _month(pub):
+        try:
+            return int(str(pub.get('month', '0')).strip() or 0)
+        except ValueError:
+            return 0
+    bibdbs = sorted(bibdbs, key=lambda pub: (int(pub['year']), _month(pub)), reverse=True)
     for i in range(len(bibdbs)):
         bibdb = bibdbs[i]
         # print(bibdb)

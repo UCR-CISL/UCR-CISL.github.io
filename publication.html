@@ -21,17 +21,7 @@ title: Publication
 
 <div>
 {% for pub in site.data.pub_auto %}
-    {% if pub.ENTRYTYPE == "misc" or pub.ENTRYTYPE == "techreport" %}
-        {% if pub.img %}
-            {% include pubentry.html %}
-        {% endif %}
-    {% endif %}
-{% endfor %}
-</div>
-
-<div>
-{% for pub in site.data.pub_auto %}
-    {% if pub.ENTRYTYPE == "inproceedings" or pub.ENTRYTYPE == "article" %}
+    {% if pub.ENTRYTYPE == "inproceedings" or pub.ENTRYTYPE == "article" or pub.ENTRYTYPE == "misc" or pub.ENTRYTYPE == "techreport" %}
         {% if pub.img %}
             {% include pubentry.html %}
         {% endif %}
