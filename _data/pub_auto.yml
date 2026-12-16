@@ -26,6 +26,24 @@
   web: https://nvidia-isaac.github.io/FORM-HOI/
   year: '2026'
 - ENTRYTYPE: misc
+  ID: CooperCast
+  archivePrefix: arXiv
+  author: Yubin Choi, Ruoshen Mo, Zhaowei Tan, Hang Qiu
+  bibtex: "@misc{CooperCast,\n  title = {CooperCast: Coordinating C-V2X Direct Communication\
+    \ for Cooperative Perception},\n  author = {Yubin Choi and Ruoshen Mo and Zhaowei\
+    \ Tan and Hang Qiu},\n  year = {2026},\n  month = {12},\n  eprint = {2612.20277},\n\
+    \  archivePrefix = {arXiv},\n  primaryClass = {cs.NI},\n  url = {https://arxiv.org/abs/2612.20277}\n\
+    }"
+  conf: ''
+  eprint: '2612.20277'
+  img: coopercast.png
+  month: '12'
+  primaryClass: cs.NI
+  tag: CA
+  title: 'CooperCast: Coordinating C-V2X Direct Communication for Cooperative Perception'
+  url: https://arxiv.org/abs/2612.20277
+  year: '2026'
+- ENTRYTYPE: misc
   ID: ChirpV2X
   archivePrefix: arXiv
   author: Tingyu Shui, Yubin Choi, Bo Wu, Hang Qiu, Walid Saad
