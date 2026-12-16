@@ -1,3 +1,23 @@
+- ENTRYTYPE: inproceedings
+  ID: RANBO
+  address: New York, NY, USA
+  author: Yubin Choi, Ruoshen Mo, Zhaowei Tan, Hang Qiu
+  bibtex: "@inproceedings{RANBO,\n  author = {Choi, Yubin and Mo, Ruoshen and Tan,\
+    \ Zhaowei and Qiu, Hang},\n  title = {RANBO: RAN-Level Breakout for Locality-Aware\
+    \ Mobile Networking},\n  year = {2027},\n  month = {02},\n  booktitle = {Proceedings\
+    \ of the 28th International Workshop on Mobile Computing Systems and Applications},\n\
+    \  publisher = {Association for Computing Machinery},\n  address = {New York,\
+    \ NY, USA},\n  series = {ACM HotMobile '27}\n}"
+  booktitle: Proceedings of the 28th International Workshop on Mobile Computing Systems
+    and Applications
+  conf: ACM HotMobile '27
+  img: ranbo.png
+  month: '02'
+  publisher: Association for Computing Machinery
+  series: ACM HotMobile '27
+  tag: CA
+  title: 'RANBO: RAN-Level Breakout for Locality-Aware Mobile Networking'
+  year: '2027'
 - ENTRYTYPE: misc
   ID: FORMHOI
   archivePrefix: arXiv
