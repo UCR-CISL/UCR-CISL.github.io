@@ -64,6 +64,27 @@
   url: https://arxiv.org/abs/2612.20277
   year: '2026'
 - ENTRYTYPE: misc
+  ID: Coop3rSLAM
+  archivePrefix: arXiv
+  author: Justin Yue, Anatulya Nandi, Neda Farahmandi, Stanley Lew, Xiang Chen, Jiasi
+    Chen, Srikanth V. Krishnamurthy, Hang Qiu
+  bibtex: "@misc{Coop3rSLAM,\n  title = {Coop3rSLAM: Infrastructure-less Cooperative\
+    \ SLAM with Feed-forward 3D Reconstruction Priors},\n  author = {Justin Yue and\
+    \ Anatulya Nandi and Neda Farahmandi and Stanley Lew and Xiang Chen and Jiasi\
+    \ Chen and Srikanth V. Krishnamurthy and Hang Qiu},\n  year = {2026},\n  month\
+    \ = {12},\n  eprint = {2612.25705},\n  archivePrefix = {arXiv},\n  primaryClass\
+    \ = {cs.RO},\n  url = {https://arxiv.org/abs/2612.25705}\n}"
+  conf: ''
+  eprint: '2612.25705'
+  img: coop3rslam.png
+  month: '12'
+  primaryClass: cs.RO
+  tag: CA
+  title: 'Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction
+    Priors'
+  url: https://arxiv.org/abs/2612.25705
+  year: '2026'
+- ENTRYTYPE: misc
   ID: ChirpV2X
   archivePrefix: arXiv
   author: Tingyu Shui, Yubin Choi, Bo Wu, Hang Qiu, Walid Saad
