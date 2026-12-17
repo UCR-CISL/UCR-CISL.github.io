@@ -1,4 +1,61 @@
 - ENTRYTYPE: inproceedings
+  ID: SplatAnywhere
+  author: Jianpeng Yao, Justin Yue, Tiffany Chen, Hang Qiu
+  bibtex: "@inproceedings{SplatAnywhere,\n  title = {SplatAnywhere: 3D Gaussian Splatting\
+    \ from Sparse and Inconsistent Street Panoramas},\n  author = {Jianpeng Yao and\
+    \ Justin Yue and Tiffany Chen and Hang Qiu},\n  booktitle = {The Fifteenth International\
+    \ Conference on Learning Representations},\n  month = {04},\n  year = {2027},\n\
+    \  url = {https://openreview.net/forum?id=r5xM0GQW4G},\n  series = {ICLR '27}\n\
+    }"
+  booktitle: The Fifteenth International Conference on Learning Representations
+  conf: ICLR '27
+  img: splatanywhere.gif
+  month: '04'
+  series: ICLR '27
+  tag: PAI
+  title: 'SplatAnywhere: 3D Gaussian Splatting from Sparse and Inconsistent Street
+    Panoramas'
+  url: https://openreview.net/forum?id=r5xM0GQW4G
+  year: '2027'
+- ENTRYTYPE: inproceedings
+  ID: CooperTrace
+  author: Bo Wu, Dylan Wong, Jerry Li, Jiachen Li, Hang Qiu
+  bibtex: "@inproceedings{CooperTrace,\n  title = {CooperTrace: Cooperative Multi-Modal\
+    \ End-to-End Motion Prediction via V2X Communication},\n  author = {Bo Wu and\
+    \ Dylan Wong and Jerry Li and Jiachen Li and Hang Qiu},\n  booktitle = {The Fifteenth\
+    \ International Conference on Learning Representations},\n  month = {04},\n  year\
+    \ = {2027},\n  url = {https://openreview.net/forum?id=EZiHUXzMtY},\n  series =\
+    \ {ICLR '27}\n}"
+  booktitle: The Fifteenth International Conference on Learning Representations
+  conf: ICLR '27
+  img: coopertrace.png
+  month: '04'
+  series: ICLR '27
+  tag: CA
+  title: 'CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X
+    Communication'
+  url: https://openreview.net/forum?id=EZiHUXzMtY
+  year: '2027'
+- ENTRYTYPE: inproceedings
+  ID: CalibBench
+  author: Justin Yue, Bhargav HS, Anatulya Nandi, Divyank Shah, Ayoub El Azami El
+    Idrissi, Konstantinos Karydis, Hang Qiu
+  bibtex: "@inproceedings{CalibBench,\n  title = {CalibBench: Diverse Multimodal Calibration\
+    \ Benchmark},\n  author = {Justin Yue and Bhargav HS and Anatulya Nandi and Divyank\
+    \ Shah and Ayoub El Azami El Idrissi and Konstantinos Karydis and Hang Qiu},\n\
+    \  booktitle = {The Fifteenth International Conference on Learning Representations},\n\
+    \  month = {04},\n  year = {2027},\n  url = {https://openreview.net/forum?id=tqmPXEtoDd},\n\
+    \  series = {ICLR '27}\n}"
+  booktitle: The Fifteenth International Conference on Learning Representations
+  conf: ICLR '27
+  img: calibbench.png
+  month: '04'
+  series: ICLR '27
+  tag: PAI
+  title: 'CalibBench: Diverse Multimodal Calibration Benchmark'
+  url: https://openreview.net/forum?id=tqmPXEtoDd
+  year: '2027'
+- ENTRYTYPE: inproceedings
   ID: RANBO
   address: New York, NY, USA
   author: Yubin Choi, Ruoshen Mo, Zhaowei Tan, Hang Qiu
