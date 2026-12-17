@@ -40,11 +40,11 @@
   ID: CalibBench
   author: Justin Yue, Bhargav HS, Anatulya Nandi, Divyank Shah, Ayoub El Azami El
     Idrissi, Konstantinos Karydis, Hang Qiu
-  bibtex: "@inproceedings{CalibBench,\n  title = {CalibBench: Diverse Multimodal Calibration\
-    \ Benchmark},\n  author = {Justin Yue and Bhargav HS and Anatulya Nandi and Divyank\
-    \ Shah and Ayoub El Azami El Idrissi and Konstantinos Karydis and Hang Qiu},\n\
-    \  booktitle = {The Fifteenth International Conference on Learning Representations},\n\
-    \  month = {04},\n  year = {2027},\n  url = {https://openreview.net/forum?id=tqmPXEtoDd},\n\
+  bibtex: "@inproceedings{CalibBench,\n  title = {CalibBench: Diverse Cross-Modal\
+    \ Calibration Benchmark},\n  author = {Justin Yue and Bhargav HS and Anatulya\
+    \ Nandi and Divyank Shah and Ayoub El Azami El Idrissi and Konstantinos Karydis\
+    \ and Hang Qiu},\n  booktitle = {The Fifteenth International Conference on Learning\
+    \ Representations},\n  month = {04},\n  year = {2027},\n  url = {https://openreview.net/forum?id=tqmPXEtoDd},\n\
     \  series = {ICLR '27}\n}"
   booktitle: The Fifteenth International Conference on Learning Representations
   conf: ICLR '27
@@ -52,7 +52,7 @@
   month: '04'
   series: ICLR '27
   tag: PAI
-  title: 'CalibBench: Diverse Multimodal Calibration Benchmark'
+  title: 'CalibBench: Diverse Cross-Modal Calibration Benchmark'
   url: https://openreview.net/forum?id=tqmPXEtoDd
   year: '2027'
 - ENTRYTYPE: inproceedings
