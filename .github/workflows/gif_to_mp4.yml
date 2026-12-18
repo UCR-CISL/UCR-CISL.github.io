@@ -1,0 +1,46 @@
+name: Convert GIF thumbnails to MP4
+
+# Publication thumbnails that are GIFs are shown as lightweight looping MP4s
+# (assets/imgs/anim/<name>.mp4 + <name>.jpg poster). This keeps them in sync
+# whenever a GIF is added or replaced.
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'assets/imgs/*.gif'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Convert new or changed GIFs
+        run: |
+          mkdir -p assets/imgs/anim
+          for gif in assets/imgs/*.gif; do
+            name=$(basename "$gif" .gif)
+            mp4="assets/imgs/anim/$name.mp4"
+            jpg="assets/imgs/anim/$name.jpg"
+            gif_t=$(git log -1 --format=%ct -- "$gif")
+            mp4_t=$(git log -1 --format=%ct -- "$mp4" 2>/dev/null)
+            if [ ! -f "$mp4" ] || [ -z "$mp4_t" ] || [ "$gif_t" -gt "$mp4_t" ]; then
+              echo "Converting $gif"
+              ffmpeg -v error -y -i "$gif" -movflags +faststart -pix_fmt yuv420p \
+                -vf "scale='min(640,iw)':-2:flags=lanczos" -c:v libx264 -preset veryfast -crf 26 -an "$mp4"
+              ffmpeg -v error -y -i "$gif" -vf "select=eq(n\,0),scale='min(640,iw)':-2" -frames:v 1 -q:v 4 "$jpg"
+            fi
+          done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/imgs/anim
+          git diff --cached --quiet || (git commit -m "Update MP4 thumbnails from GIFs" && git push)

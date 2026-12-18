@@ -417,9 +417,11 @@
     transition: transform 0.25s ease;
 }
 
-.pubimg img {
+.pubimg img,
+.pubimg video {
     display: block;
     width: 100%;
+    height: auto;
 }
 
 .pubimg:hover {

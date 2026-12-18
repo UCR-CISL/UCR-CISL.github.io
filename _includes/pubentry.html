@@ -1,6 +1,16 @@
 <div class="pubwraper">
     <div class="pubimg">
-        <img class="center" src="{{ site.baseurl }}/assets/imgs/{{pub.img}}" alt="{{pub.title}} thumbnail">
+        {% assign img_ext = pub.img | split: '.' | last | downcase %}
+        {% if img_ext == "gif" %}
+        {% assign img_stem = pub.img | remove: '.gif' %}
+        <video class="center lazy-loop" muted loop playsinline preload="none"
+               poster="{{ site.baseurl }}/assets/imgs/anim/{{ img_stem }}.jpg"
+               aria-label="{{pub.title}} thumbnail">
+            <source src="{{ site.baseurl }}/assets/imgs/anim/{{ img_stem }}.mp4" type="video/mp4">
+        </video>
+        {% else %}
+        <img class="center" src="{{ site.baseurl }}/assets/imgs/{{pub.img}}" alt="{{pub.title}} thumbnail" loading="lazy" decoding="async">
+        {% endif %}
     </div>
     <div class = "spacer"></div>
     <div class="pubentry">
