@@ -142,6 +142,29 @@
   url: https://arxiv.org/abs/2612.25705
   year: '2026'
 - ENTRYTYPE: misc
+  ID: EMCoP
+  archivePrefix: arXiv
+  author: Advait Gupta, Hasin Us Sami, Basak Guler, Hang Qiu, Srikanth Krishnamurthy,
+    Amit Roy-Chowdhury
+  bibtex: "@misc{EMCoP,\n  title = {EMCoP: Efficient Multi-Task Cooperative Perception},\n\
+    \  author = {Advait Gupta and Hasin Us Sami and Basak Guler and Hang Qiu and Srikanth\
+    \ Krishnamurthy and Amit Roy-Chowdhury},\n  year = {2026},\n  month = {12},\n\
+    \  eprint = {2612.29142},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV},\n\
+    \  url = {https://arxiv.org/abs/2612.29142}\n}"
+  code: https://github.com/UCR-Vision-and-Learning-Group/EMCoP
+  conf: ''
+  eprint: '2612.29142'
+  hfdl: https://huggingface.co/UCR-VLG/EMCoP
+  img: emcop.png
+  model: https://huggingface.co/UCR-VLG/EMCoP
+  month: '12'
+  primaryClass: cs.CV
+  tag: CA
+  title: 'EMCoP: Efficient Multi-Task Cooperative Perception'
+  url: https://arxiv.org/abs/2612.29142
+  web: https://ucr-vision-and-learning-group.github.io/EMCoP/
+  year: '2026'
+- ENTRYTYPE: misc
   ID: EgoREACH
   archivePrefix: arXiv
   author: Jikai Wang, Tianrui Wang, Justin Yue, Bowen Wen, Ziqian Wang, Kuan Fang,
