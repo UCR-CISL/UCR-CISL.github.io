@@ -142,6 +142,29 @@
   url: https://arxiv.org/abs/2612.25705
   year: '2026'
 - ENTRYTYPE: misc
+  ID: EgoREACH
+  archivePrefix: arXiv
+  author: Jikai Wang, Tianrui Wang, Justin Yue, Bowen Wen, Ziqian Wang, Kuan Fang,
+    Hang Qiu, Xiaochen Liu, Yu Xiang
+  bibtex: "@misc{EgoREACH,\n  title = {EgoREACH: A Real-World Egocentric Dataset of\
+    \ Actions, Camera Trajectories, and 3D Hand Poses at Work},\n  author = {Jikai\
+    \ Wang and Tianrui Wang and Justin Yue and Bowen Wen and Ziqian Wang and Kuan\
+    \ Fang and Hang Qiu and Xiaochen Liu and Yu Xiang},\n  year = {2026},\n  month\
+    \ = {12},\n  eprint = {2612.17667},\n  archivePrefix = {arXiv},\n  primaryClass\
+    \ = {cs.CV},\n  url = {https://arxiv.org/abs/2612.17667}\n}"
+  code: https://github.com/IRVLUTD/egoreach-toolkit
+  conf: ''
+  eprint: '2612.17667'
+  img: egoreach.gif
+  month: '12'
+  primaryClass: cs.CV
+  tag: PAI
+  title: 'EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories,
+    and 3D Hand Poses at Work'
+  url: https://arxiv.org/abs/2612.17667
+  web: https://irvlutd.github.io/EgoREACH/
+  year: '2026'
+- ENTRYTYPE: misc
   ID: ChirpV2X
   archivePrefix: arXiv
   author: Tingyu Shui, Yubin Choi, Bo Wu, Hang Qiu, Walid Saad
