@@ -1,0 +1,33 @@
+<script>
+// Publication thumbnails load one at a time, top to bottom, until all are
+// loaded. Animated thumbnails are short muted MP4 loops (converted from the
+// GIFs in assets/imgs by .github/workflows/gif_to_mp4.yml); each starts
+// playing once loaded. Visitors who prefer reduced motion see the poster.
+(function () {
+  var items = Array.prototype.slice.call(document.querySelectorAll('.seq-thumb'));
+  if (!items.length) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function next() {
+    var el = items.shift();
+    if (!el) return;
+    var done = false;
+    function finish() { if (done) return; done = true; clearTimeout(t); next(); }
+    var t = setTimeout(finish, 10000);  // never let one slow file stall the rest
+    if (el.tagName === 'VIDEO') {
+      el.addEventListener('loadeddata', function () {
+        if (!reduce) { var p = el.play(); if (p && p.catch) p.catch(function () {}); }
+        finish();
+      }, { once: true });
+      el.addEventListener('error', finish, { once: true });
+      el.preload = 'auto';
+      el.src = el.dataset.src;
+      el.load();
+    } else {
+      el.addEventListener('load', finish, { once: true });
+      el.addEventListener('error', finish, { once: true });
+      el.src = el.dataset.src;
+    }
+  }
+  next();
+})();
+</script>
