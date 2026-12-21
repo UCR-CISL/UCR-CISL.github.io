@@ -755,16 +755,24 @@
 
 /* Research Highlights (Publications page) */
 .hl { margin: 0.5rem 0 1.5rem; }
-.hl-topic { display: flex; gap: 1rem; padding: 0.6rem 0; border-top: 1px solid #e5e5e5; }
-.hl-topic:first-child { border-top: none; }
-.hl-name { flex: 0 0 11rem; font-weight: 700; color: #000080; }
+.hl-topic { display: flex; gap: 1rem; padding: 0.3rem 0; }
+.hl-name { flex: 0 0 10rem; font-weight: 700; color: #000080; }
 .hl-body { flex: 1; min-width: 0; }
-.hl-sub { margin-bottom: 0.4rem; }
-.hl-subname { display: block; margin-bottom: 0.2rem; font-size: 0.85rem; font-weight: 600; color: #555; }
-.hl-chip { display: inline-block; white-space: nowrap; margin: 0 0.35rem 0.35rem 0; padding: 0.05rem 0.55rem;
-           border: 1px solid #d6d9e6; border-radius: 999px; background: #f6f7fb; font-size: 0.85rem; line-height: 1.6; }
-.hl-chip em { color: #333; }
+.hl-sub { display: flex; gap: 1rem; margin-bottom: 0.15rem; }
+.hl-topic-subs { flex-direction: column; gap: 0.2rem; }
+.hl-topic-subs .hl-name { flex: none; }
+.hl-subname { flex: 0 0 10rem; padding-left: 0.8rem; box-sizing: border-box; font-size: 0.85rem; font-weight: 600; color: #1f4e9e; line-height: 1.6; }
+.hl-chips { flex: 1; min-width: 0; }
+.hl-chip { display: inline-flex; align-items: baseline; gap: 0.35rem; white-space: nowrap; margin: 0 0.25rem 0.3rem 0; padding: 0.05rem 0.55rem;
+           border: 1px solid #d6d9e6; border-radius: 999px; background: #f6f7fb;
+           font-size: 0.8rem; line-height: 1.45; text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.hl-chip:hover { text-decoration: none; border-color: #000080; box-shadow: 0 1px 4px rgba(0,0,0,.12); transform: translateY(-1px); }
+.hl-id { font-weight: 600; color: #222; }
+.hl-venue { font-size: 0.8rem; color: #1f4e9e; }
+.hl-venue::before { content: "\00B7"; margin-right: 0.35rem; color: #aaa; }
 @media (max-width: 640px) {
-  .hl-topic { flex-direction: column; gap: 0.3rem; }
+  .hl-topic { flex-direction: column; gap: 0.2rem; }
   .hl-name { flex: none; }
+  .hl-sub { flex-direction: column; gap: 0; }
+  .hl-subname { flex: none; margin-bottom: 0.15rem; padding-left: 0.6rem; line-height: 1.4; }
 }

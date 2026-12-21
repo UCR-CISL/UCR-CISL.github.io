@@ -5,9 +5,9 @@
   name: Cooperative Autonomy
   subs:
     - key: learning
-      name: Cooperative Learning
+      name: Multi-agent Learning
     - key: network
-      name: V2X Systems & Networking
+      name: Systems and Networking
 - tag: PAI
   name: Physical AI
 - tag: mlsys
