@@ -31,6 +31,7 @@
   img: coopertrace.png
   month: '04'
   series: ICLR '27
+  subtag: learning
   tag: CA
   title: 'CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X
     Communication'
@@ -72,6 +73,7 @@
   month: '02'
   publisher: Association for Computing Machinery
   series: ACM HotMobile '27
+  subtag: network
   tag: CA
   title: 'RANBO: RAN-Level Breakout for Locality-Aware Mobile Networking'
   year: '2027'
@@ -309,6 +311,7 @@
   note: Spotlight
   series: ECCV '26
   star: https://github.com/UCR-CISL/CooperScene
+  subtag: learning
   tag: CA
   talk: https://www.youtube.com/watch?v=sQWY9j6KRMo
   title: 'CooperScene: Multi-Modal Cooperative Autonomy Benchmark with C-V2X Communication
@@ -426,6 +429,7 @@
   month: '05'
   note: Oral Presentation
   series: AAMAS '26
+  subtag: learning
   tag: CA
   title: 'CoopReflect: Towards Natural Language Communication for Cooperative Autonomous
     Driving via Multi-Agent Learning'
@@ -446,6 +450,7 @@
   img: coopertrim.png
   month: '04'
   series: ICLR '26
+  subtag: learning
   tag: CA
   title: 'CooperTrim: Adaptive Data Selection for Uncertainty-Aware Cooperative Perception'
   url: https://arxiv.org/abs/2602.13287
@@ -538,6 +543,7 @@
   pages: "305\u2013311"
   publisher: Association for Computing Machinery
   series: ACM SenSys '25
+  subtag: network
   tag: CA
   title: 'SEE-V2X: C-V2X Direct Communication Dataset: An Application-Centric Approach'
   url: https://doi.org/10.1145/3715014.3722077
@@ -606,6 +612,7 @@
   number: '7'
   pages: 10092-10108
   series: IEEE TVT
+  subtag: network
   tag: CA
   title: 'CATS: A Framework for Cooperative Autonomy Trust \& Security'
   url: https://ieeexplore.ieee.org/document/10919219
@@ -638,6 +645,7 @@
   publisher: IEEE
   series: IEEE RA-L
   star: https://github.com/tasl-lab/CMP/
+  subtag: learning
   tag: CA
   title: 'CMP: Cooperative Motion Prediction with Multi-Agent Communication'
   url: https://arxiv.org/pdf/2403.17916
@@ -718,6 +726,7 @@
   pages: "141\u2013154"
   publisher: Association for Computing Machinery
   series: ACM SenSys '24
+  subtag: network
   tag: CA
   title: Boosting Collaborative Vehicular Perception on the Edge with Vehicle-to-Vehicle
     Communication
@@ -877,6 +886,7 @@
   month: '06'
   series: CVPR '22
   star: https://github.com/UT-Austin-RPL/Coopernaut
+  subtag: learning
   tag: CA
   title: 'Coopernaut: End-to-End Driving with Cooperative Perception for Networked
     Vehicles'
@@ -902,6 +912,7 @@
   month: '06'
   series: ACM MobiSys '22
   star: https://github.com/hangqiu/AutoCastSim
+  subtag: network
   tag: CA
   talk: https://www.youtube.com/watch?v=EZ8t9eaddyM
   title: 'AutoCast: Scalable Infrastructure-less Cooperative Perception for Distributed
@@ -1125,6 +1136,7 @@
   publisher: '{USENIX} Association'
   series: USENIX NSDI '20
   star: https://github.com/USC-NSL/CarMap
+  subtag: network
   tag: CA
   title: 'CarMap: Fast 3D Feature Map Updates for Automobiles '
   url: https://www.usenix.org/system/files/nsdi20-paper-ahmad.pdf
@@ -1290,6 +1302,7 @@
   publisher: Association for Computing Machinery
   series: ACM MobiSys '18
   star: https://github.com/hangqiu/AVR16
+  subtag: network
   tag: CA
   talk: https://youtu.be/QWrEl1-m0ho
   title: 'AVR: Augmented Vehicular Reality'

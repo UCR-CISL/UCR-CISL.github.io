@@ -1,0 +1,14 @@
+# Research Highlights on the Publications page.
+# Each topic lists papers whose bib `tag` matches; topics with `subs` group
+# them further by the bib `subtag` field. Preprints (@misc) are never shown.
+- tag: CA
+  name: Cooperative Autonomy
+  subs:
+    - key: learning
+      name: Cooperative Learning
+    - key: network
+      name: V2X Systems & Networking
+- tag: PAI
+  name: Physical AI
+- tag: mlsys
+  name: System for Edge ML

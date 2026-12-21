@@ -23,7 +23,7 @@ booktitle_series_map = load_venues()
 # Fields used only by the website (links, images, badges, highlights) or too
 # long for a citation; they are left out of the copyable BibTeX.
 BIBTEX_EXCLUDE = {
-    'img', 'tag', 'code', 'web', 'star', 'demo', 'data', 'talk', 'model', 'hfdl',
+    'img', 'tag', 'subtag', 'code', 'web', 'star', 'demo', 'data', 'talk', 'model', 'hfdl',
     'slides', 'video', 'keywords', 'abstract', 'note',
     'mediaa', 'mediaaurl', 'mediab', 'mediaburl', 'mediac', 'mediacurl',
 }

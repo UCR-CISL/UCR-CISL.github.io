@@ -1,35 +1,20 @@
-<div class="clearfix">
-<div>
-    <div class="pubimg"><strong><span style="color:#000080;">Cooperative Autonomy </span></strong></div>
-    <div class="pubentry">
-    {% for pub in site.data.pub_auto %}
-        {% if pub.tag == "CA" and pub.ENTRYTYPE != "misc" %}
-            &#9679;&nbsp;<em>{{ pub.ID }}&nbsp;(<a href="{{ pub.url }}">{{ pub.series }}</a>) &nbsp; </em>
-        {% endif %}
-    {% endfor %}
+{% comment %} Topics and sub-topics come from _data/research_topics.yml {% endcomment %}
+<div class="hl">
+{% for topic in site.data.research_topics %}
+  <div class="hl-topic">
+    <div class="hl-name">{{ topic.name }}</div>
+    <div class="hl-body">
+    {% if topic.subs %}
+      {% for sub in topic.subs %}
+      <div class="hl-sub">
+        <span class="hl-subname">{{ sub.name }}</span>
+        {% for pub in site.data.pub_auto %}{% if pub.tag == topic.tag and pub.subtag == sub.key and pub.ENTRYTYPE != "misc" %}<span class="hl-chip"><em>{{ pub.ID }}</em> &middot; <a href="{{ pub.url }}">{{ pub.series }}</a></span>{% endif %}{% endfor %}
+      </div>
+      {% endfor %}
+    {% else %}
+      {% for pub in site.data.pub_auto %}{% if pub.tag == topic.tag and pub.ENTRYTYPE != "misc" %}<span class="hl-chip"><em>{{ pub.ID }}</em> &middot; <a href="{{ pub.url }}">{{ pub.series }}</a></span>{% endif %}{% endfor %}
+    {% endif %}
     </div>
-</div>
-
-<div>
-    <div class="pubimg"><strong><span style="color:#000080;">Physical AI </span></strong></div>
-    <div class="pubentry">
-    {% for pub in site.data.pub_auto %}
-        {% if pub.tag == "PAI" and pub.ENTRYTYPE != "misc" %}
-            &#9679;&nbsp;<em>{{ pub.ID }}&nbsp;(<a href="{{ pub.url }}">{{ pub.series }}</a>) &nbsp;</em>
-        {% endif %}
-    {% endfor %}
-    </div>
-</div>
-
-<div>
-    <div class="pubimg"><strong><span style="color:#000080;">System for Edge ML </span></strong></div>
-    <div class="pubentry">
-    {% for pub in site.data.pub_auto %}
-        {% if pub.tag == "mlsys" and pub.ENTRYTYPE != "misc" %}
-            &#9679;&nbsp;<em>{{ pub.ID }}&nbsp;(<a href="{{ pub.url }}">{{ pub.series }}</a>) &nbsp;</em>
-        {% endif %}
-    {% endfor %}
-    </div>
-</div>
-
+  </div>
+{% endfor %}
 </div>
