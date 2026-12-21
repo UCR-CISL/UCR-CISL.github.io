@@ -1,5 +1,7 @@
 <!-- Fills in Hugging Face download counts for publication entries with an `hfdl` field.
-     Uses the public Hugging Face API (no token). Badges stay hidden if the request fails. -->
+     `hfdl` may list several repositories separated by spaces; their counts are added up, plus the optional
+     `dlbase` (downloads counted before the data moved to Hugging Face).
+     Uses the public Hugging Face API (no token). Badges stay hidden if nothing can be shown. -->
 <script>
 (function () {
   function fmt(n) {
@@ -16,16 +18,22 @@
   }
   function run() {
     document.querySelectorAll('a.hf-button').forEach(function (el) {
-      var url = apiUrl(el.getAttribute('href') || '');
-      if (!url) return;
-      fetch(url).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-        if (!d) return;
-        var n = d.downloadsAllTime != null ? d.downloadsAllTime : d.downloads;
-        if (!n) return;  // hide until the repo has recorded downloads
+      var repos = (el.getAttribute('data-repos') || el.getAttribute('href') || '').split(/[\s,]+/).filter(Boolean);
+      var base = parseInt(el.getAttribute('data-base') || '0', 10) || 0;
+      Promise.all(repos.map(function (href) {
+        var url = apiUrl(href);
+        if (!url) return 0;
+        return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+          return d ? (d.downloadsAllTime != null ? d.downloadsAllTime : d.downloads) || 0 : 0;
+        }).catch(function () { return 0; });
+      })).then(function (counts) {
+        var hf = counts.reduce(function (a, b) { return a + b; }, 0), n = base + hf;
+        if (!n) return;  // hide until there are recorded downloads
         el.querySelector('.hf-count').textContent = fmt(n);
-        el.title = n.toLocaleString() + ' downloads on Hugging Face';
+        el.title = n.toLocaleString() + ' downloads' +
+                   (base ? ' (' + hf.toLocaleString() + ' on Hugging Face, ' + base.toLocaleString() + ' before)' : ' on Hugging Face');
         el.style.display = 'inline-flex';
-      }).catch(function () {});
+      });
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
