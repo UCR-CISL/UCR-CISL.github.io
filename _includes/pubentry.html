@@ -3,12 +3,12 @@
         {% assign img_ext = pub.img | split: '.' | last | downcase %}
         {% if img_ext == "gif" %}
         {% assign img_stem = pub.img | remove: '.gif' %}
-        <video class="center seq-thumb" muted loop playsinline preload="none"
+        <video class="center" autoplay muted loop playsinline
                poster="{{ site.baseurl }}/assets/imgs/anim/{{ img_stem }}.jpg"
-               data-src="{{ site.baseurl }}/assets/imgs/anim/{{ img_stem }}.mp4"
+               src="{{ site.baseurl }}/assets/imgs/anim/{{ img_stem }}.mp4"
                aria-label="{{pub.title}} thumbnail"></video>
         {% else %}
-        <img class="center" src="{{ site.baseurl }}/assets/imgs/{{pub.img}}" alt="{{pub.title}} thumbnail" decoding="async"{% if forloop.index <= 8 %} fetchpriority="high"{% else %} fetchpriority="low"{% endif %}>
+        <img class="center" src="{{ site.baseurl }}/assets/imgs/{{pub.img}}" alt="{{pub.title}} thumbnail">
         {% endif %}
     </div>
     <div class = "spacer"></div>
