@@ -1,33 +1,30 @@
 <script>
-// Publication thumbnails load one at a time, top to bottom, until all are
-// loaded. Animated thumbnails are short muted MP4 loops (converted from the
-// GIFs in assets/imgs by .github/workflows/gif_to_mp4.yml); each starts
-// playing once loaded. Visitors who prefer reduced motion see the poster.
+// Animated publication thumbnails are short muted MP4 loops (converted from
+// the GIFs in assets/imgs by .github/workflows/gif_to_mp4.yml). They all load
+// right away, newest papers first: a few download in parallel, and each next
+// one starts as soon as a slot frees up. Static thumbnails are plain <img>s,
+// with the newest ones fetched at high priority. Each video plays once
+// loaded; visitors who prefer reduced motion see the poster image.
 (function () {
-  var items = Array.prototype.slice.call(document.querySelectorAll('.seq-thumb'));
-  if (!items.length) return;
+  var queue = Array.prototype.slice.call(document.querySelectorAll('video.seq-thumb'));
+  if (!queue.length) return;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function next() {
-    var el = items.shift();
-    if (!el) return;
+  var PARALLEL = 3;
+  function start() {
+    var v = queue.shift();
+    if (!v) return;
     var done = false;
-    function finish() { if (done) return; done = true; clearTimeout(t); next(); }
-    var t = setTimeout(finish, 10000);  // never let one slow file stall the rest
-    if (el.tagName === 'VIDEO') {
-      el.addEventListener('loadeddata', function () {
-        if (!reduce) { var p = el.play(); if (p && p.catch) p.catch(function () {}); }
-        finish();
-      }, { once: true });
-      el.addEventListener('error', finish, { once: true });
-      el.preload = 'auto';
-      el.src = el.dataset.src;
-      el.load();
-    } else {
-      el.addEventListener('load', finish, { once: true });
-      el.addEventListener('error', finish, { once: true });
-      el.src = el.dataset.src;
-    }
+    function finish() { if (done) return; done = true; clearTimeout(t); start(); }
+    var t = setTimeout(finish, 8000);  // a slow file never holds up the rest
+    v.addEventListener('loadeddata', function () {
+      if (!reduce) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      finish();
+    }, { once: true });
+    v.addEventListener('error', finish, { once: true });
+    v.preload = 'auto';
+    v.src = v.dataset.src;
+    v.load();
   }
-  next();
+  for (var i = 0; i < PARALLEL; i++) start();
 })();
 </script>

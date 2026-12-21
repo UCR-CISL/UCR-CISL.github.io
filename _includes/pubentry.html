@@ -8,8 +8,7 @@
                data-src="{{ site.baseurl }}/assets/imgs/anim/{{ img_stem }}.mp4"
                aria-label="{{pub.title}} thumbnail"></video>
         {% else %}
-        <img class="center seq-thumb" data-src="{{ site.baseurl }}/assets/imgs/{{pub.img}}" alt="{{pub.title}} thumbnail" decoding="async">
-        <noscript><img class="center" src="{{ site.baseurl }}/assets/imgs/{{pub.img}}" alt="{{pub.title}} thumbnail"></noscript>
+        <img class="center" src="{{ site.baseurl }}/assets/imgs/{{pub.img}}" alt="{{pub.title}} thumbnail" decoding="async"{% if forloop.index <= 8 %} fetchpriority="high"{% else %} fetchpriority="low"{% endif %}>
         {% endif %}
     </div>
     <div class = "spacer"></div>
