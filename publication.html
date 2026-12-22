@@ -14,6 +14,16 @@ title: Publication
 
 <div class="clearfix">
 
+<h2>Preprints</h2>
+
+<div>
+{% for pub in site.data.pub_auto %}
+    {% if pub.ENTRYTYPE == "misc" and pub.img %}
+        {% include pubentry.html %}
+    {% endif %}
+{% endfor %}
+</div>
+
 <h2>Select Publication</h2>
 
 <p> Please visit <a href="https://scholar.google.com/citations?user=9i_MgykAAAAJ&hl=en">Google Scholar</a> for a full publication list.</p>
@@ -21,7 +31,7 @@ title: Publication
 
 <div>
 {% for pub in site.data.pub_auto %}
-    {% if pub.ENTRYTYPE == "inproceedings" or pub.ENTRYTYPE == "article" or pub.ENTRYTYPE == "misc" or pub.ENTRYTYPE == "techreport" %}
+    {% if pub.ENTRYTYPE == "inproceedings" or pub.ENTRYTYPE == "article" or pub.ENTRYTYPE == "techreport" %}
         {% if pub.img %}
             {% include pubentry.html %}
         {% endif %}

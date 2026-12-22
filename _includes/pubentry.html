@@ -18,7 +18,7 @@
             <br>
             {{ pub.author }}
             <br>
-            <em>{{pub.conf}}, {{pub.year}}{% if pub.note %}, <span style="color:#ff0000;">{{pub.note}}</span>{% endif %}</em>
+            {% assign venue = pub.conf | strip %}{% if venue == "" and pub.ENTRYTYPE == "misc" %}{% assign venue = "arXiv preprint" %}{% endif %}<em>{% if venue != "" %}{{ venue }}, {% endif %}{{pub.year}}{% if pub.note %}, <span style="color:#ff0000;">{{pub.note}}</span>{% endif %}</em>
             <br>
             <div class="publinks">
                 {% if pub.url %}
