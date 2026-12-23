@@ -24,8 +24,8 @@
     \ End-to-End Motion Prediction via V2X Communication},\n  author = {Bo Wu and\
     \ Dylan Wong and Jerry Li and Jiachen Li and Hang Qiu},\n  booktitle = {The Fifteenth\
     \ International Conference on Learning Representations},\n  month = {04},\n  year\
-    \ = {2027},\n  url = {https://openreview.net/forum?id=EZiHUXzMtY},\n  series =\
-    \ {ICLR '27}\n}"
+    \ = {2027},\n  url = {https://arxiv.org/abs/2612.37560},\n  series = {ICLR '27}\n\
+    }"
   booktitle: The Fifteenth International Conference on Learning Representations
   code: https://github.com/UCR-CISL/CooperTrace
   conf: ICLR '27
@@ -38,7 +38,7 @@
   tag: CA
   title: 'CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X
     Communication'
-  url: https://openreview.net/forum?id=EZiHUXzMtY
+  url: https://arxiv.org/abs/2612.37560
   web: https://cisl.ucr.edu/CooperTrace/
   year: '2027'
 - ENTRYTYPE: inproceedings
