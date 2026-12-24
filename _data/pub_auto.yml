@@ -30,7 +30,8 @@
   code: https://github.com/UCR-CISL/CooperTrace
   conf: ICLR '27
   hfdl: https://huggingface.co/cisl-hf/CooperTrace
-  img: coopertrace.png
+  img: coopertrace.gif
+  model: https://huggingface.co/cisl-hf/CooperTrace
   month: '04'
   series: ICLR '27
   star: https://github.com/UCR-CISL/CooperTrace
