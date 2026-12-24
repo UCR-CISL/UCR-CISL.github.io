@@ -309,7 +309,7 @@
   code: https://github.com/UCR-CISL/CooperScene
   conf: ECCV '26
   data: https://huggingface.co/datasets/cisl-hf/CooperScene#download
-  dlbase: '812'
+  dlbase: '312'
   hfdl: https://huggingface.co/datasets/cisl-hf/CooperScene https://huggingface.co/cisl-hf/CooperScene
   img: cooperscene.gif
   model: https://huggingface.co/cisl-hf/CooperScene
